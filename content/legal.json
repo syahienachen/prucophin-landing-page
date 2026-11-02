@@ -1,0 +1,198 @@
+{
+  "en": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated 1 October 2026",
+      "intro": "This policy explains what PRUCOPHIN collects when you use this site, why we collect it, and what we do with it. We collect as little as the site genuinely needs.",
+      "sections": [
+        {
+          "heading": "What we collect",
+          "paragraphs": [
+            "When you send an inquiry we receive the details you type into the form: your name, business email, company, the services and engagement model you are interested in, an indicative budget, a timeline, and your description of the project.",
+            "Our hosting provider records ordinary technical information about each visit, including the pages requested, the approximate region the request came from, and the browser and device type. This is used to keep the site working and to spot abuse."
+          ]
+        },
+        {
+          "heading": "Why we collect it",
+          "paragraphs": [
+            "Inquiry details are used only to answer your inquiry and to prepare a proposal. We do not sell them, we do not pass them to advertising networks, and we do not add you to a mailing list unless you ask us to.",
+            "Technical records are retained only as long as they are needed for security and troubleshooting, and are not used to build a profile of you."
+          ]
+        },
+        {
+          "heading": "How long we keep it",
+          "paragraphs": [
+            "Inquiry details are kept for as long as needed to run the engagement, and for a reasonable period afterwards so we can answer follow-up questions. Technical records are kept for up to twelve months."
+          ]
+        },
+        {
+          "heading": "Your choices",
+          "paragraphs": [
+            "You can ask us to show you the information we hold about you, to correct it, or to delete it. You can also ask us to delete an inquiry you no longer want us to act on. Write to hello@prucophin.com and we will respond.",
+            "This site sets no advertising or analytics cookies. The only storage this site uses is the cookie that remembers your language choice, which stays on your own device and is not shared."
+          ]
+        },
+        {
+          "heading": "Changes to this policy",
+          "paragraphs": [
+            "When this policy changes we update the date at the top of this page. Material changes affecting existing inquiries will be communicated by email before they take effect."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "updated": "Last updated 1 October 2026",
+      "intro": "These terms set out the agreement between PRUCOPHIN and the client of an engagement. They are written to be read. Where they need to be specific to a project, the signed statement of work does that.",
+      "sections": [
+        {
+          "heading": "Scope of work",
+          "paragraphs": [
+            "Every engagement begins with a statement of work that names the deliverables, the timeline, the people involved, and the commercial terms. Where these terms and the statement of work differ, the statement of work applies for that engagement.",
+            "Work not named in the statement of work is out of scope. If the scope changes during an engagement, we agree the change and its effect on cost and timeline in writing before we make it."
+          ]
+        },
+        {
+          "heading": "Client responsibilities",
+          "paragraphs": [
+            "We need timely access to the people who know the business and to any systems or materials the work depends on. Delays in access move the timeline, and we will say so as soon as we know.",
+            "The client keeps ownership of the content, data and brand material it provides, and confirms that it has the right to use them for this work."
+          ]
+        },
+        {
+          "heading": "Intellectual property",
+          "paragraphs": [
+            "On final payment, the client owns the deliverables produced specifically for them, excluding any pre-existing PRUCOPHIN tooling, library code, and generic patterns that remain our property and may be reused.",
+            "We may describe the engagement in general terms and show non-confidential work, unless the client asks us in writing not to."
+          ]
+        },
+        {
+          "heading": "Payment",
+          "paragraphs": [
+            "Invoices are issued as set out in the statement of work. Work continues while an invoice is overdue only if the parties agree in writing to carry the engagement forward.",
+            "Third-party costs charged through us, such as licences or cloud services, are billed at cost and are paid when invoiced."
+          ]
+        },
+        {
+          "heading": "Liability",
+          "paragraphs": [
+            "We are responsible for our own work and for following the agreed scope. Our total liability for any engagement is limited to the fees paid for it.",
+            "We do not warrant that work will meet a particular business result. Where an outcome depends on factors outside our control, including third-party services and client-provided content, that limit applies to those factors as well."
+          ]
+        },
+        {
+          "heading": "Confidentiality",
+          "paragraphs": [
+            "Each party keeps the other's confidential information confidential and uses it only for the engagement. This obligation survives the end of the engagement by two years.",
+            "The exceptions are information that was already public, that the receiving party can show it obtained lawfully from another source, or that it is required to disclose by law."
+          ]
+        },
+        {
+          "heading": "Ending an engagement",
+          "paragraphs": [
+            "Either party may end an engagement on written notice. On the end of an engagement, the client pays for work completed to that date and receives the deliverables produced so far, together with the documentation set out in the statement of work.",
+            "Neither party is liable to the other for indirect or consequential loss arising from ending the engagement."
+          ]
+        }
+      ]
+    }
+  },
+  "id": {
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "updated": "Terakhir diperbarui 1 Oktober 2026",
+      "intro": "Kebijakan ini menjelaskan apa yang dikumpulkan PRUCOPHIN saat Anda memakai situs ini, mengapa kami mengumpulkannya, dan apa yang kami lakukan dengannya. Kami mengumpulkan seminimal mungkin sesuai kebutuhan situs.",
+      "sections": [
+        {
+          "heading": "Apa yang kami kumpulkan",
+          "paragraphs": [
+            "Saat Anda mengirim pertanyaan, kami menerima detail yang Anda isi pada formulir: nama Anda, email bisnis, perusahaan, layanan dan model engagement yang Anda minati, perkiraan anggaran, jadwal, dan deskripsi project Anda.",
+            "Penyedia hosting kami mencatat informasi teknis biasa pada setiap kunjungan, termasuk halaman yang diminta, wilayah perkiraan asal permintaan, serta jenis peramban dan perangkat. Ini dipakai untuk menjaga situs tetap berjalan dan mendeteksi penyalahgunaan."
+          ]
+        },
+        {
+          "heading": "Mengapa kami mengumpulkannya",
+          "paragraphs": [
+            "Detail pertanyaan hanya dipakai untuk menjawab pertanyaan Anda dan menyiapkan proposal. Kami tidak menjualnya, tidak menyalurkannya ke jaringan iklan, dan tidak menambahkan Anda ke daftar surel kecuali Anda meminta.",
+            "Catatan teknis disimpan hanya selama diperlukan untuk keamanan dan pemecahan masalah, dan tidak dipakai untuk menyusun profil tentang Anda."
+          ]
+        },
+        {
+          "heading": "Berapa lama kami menyimpannya",
+          "paragraphs": [
+            "Detail pertanyaan disimpan selama yang diperlukan untuk menjalankan kerja sama, dan untuk jangka waktu yang wajar setelahnya agar kami masih dapat menjawab pertanyaan lanjutan. Catatan teknis disimpan paling lama dua belas bulan."
+          ]
+        },
+        {
+          "heading": "Pilihan Anda",
+          "paragraphs": [
+            "Anda dapat meminta kami menampilkan informasi yang kami simpan tentang Anda, memperbaikinya, atau menghapusnya. Anda juga dapat meminta kami menghapus pertanyaan yang tidak lagi ingin Anda tindak lanjuti. Tulislah ke hello@prucophin.com dan kami akan menjawab.",
+            "Situs ini tidak memasang cookie iklan maupun analitik. Satu-satunya penyimpanan yang dipakai situs ini adalah cookie yang mengingat pilihan bahasa Anda, yang tetap di perangkat Anda sendiri dan tidak dibagikan."
+          ]
+        },
+        {
+          "heading": "Perubahan kebijakan ini",
+          "paragraphs": [
+            "Ketika kebijakan ini berubah, kami memperbarui tanggal di bagian atas halaman ini. Perubahan penting yang memengaruhi pertanyaan yang sudah ada akan kami sampaikan lewat surel sebelum berlaku."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Syarat & Ketentuan",
+      "updated": "Terakhir diperbarui 1 Oktober 2026",
+      "intro": "Syarat ini mengatur hubungan antara PRUCOPHIN dan klien sebuah kerja sama. Syarat ini ditulis untuk dibaca. Wherever perlu kekhususan sebuah project, pernyataan kerja yang ditandatangani yang mengaturnya.",
+      "sections": [
+        {
+          "heading": "Lingkup pekerjaan",
+          "paragraphs": [
+            "Setiap kerja sama dimulai dengan pernyataan kerja yang menyebut hasil kerja, jadwal, pihak yang terlibat, dan ketentuan komersial. Apabila syarat ini dan pernyataan kerja berbeda, pernyataan kerja yang berlaku untuk kerja sama tersebut.",
+            "Pekerjaan yang tidak disebut dalam pernyataan kerja berada di luar lingkup. Bila lingkup berubah di tengah jalan, kami menyepakati perubahan itu beserta dampak biaya dan jadwalnya secara tertulis sebelum mengerjakannya."
+          ]
+        },
+        {
+          "heading": "Tanggung jawab klien",
+          "paragraphs": [
+            "Kami memerlukan akses tepat waktu kepada orang-orang yang memahami bisnis tersebut, serta sistem atau materi yang menjadi dasar pekerjaan. Keterlambatan akses menggeser jadwal, dan kami akan mengatakannya segera setelah kami mengetahuinya.",
+            "Klien tetap memiliki konten, data, dan materi merek yang diberikannya, dan memastikan bahwa ia berhak menggunakannya untuk pekerjaan ini."
+          ]
+        },
+        {
+          "heading": "Hak kekayaan intelektual",
+          "paragraphs": [
+            "Setelah pelunasan, klien memiliki hasil kerja yang secara khusus dibuat untuk mereka, di luar perkakas PRUCOPHIN yang sudah ada sebelumnya, kode pustaka, dan pola umum yang tetap menjadi milik kami dan boleh dipakai ulang.",
+            "Kami dapat menjelaskan kerja sama secara umum dan menampilkan pekerjaan yang tidak rahasia, kecuali klien meminta secara tertulis untuk tidak melakukannya."
+          ]
+        },
+        {
+          "heading": "Pembayaran",
+          "paragraphs": [
+            "Faktur diterbitkan sebagaimana diatur dalam pernyataan kerja. Pekerjaan tetap berjalan selagi invoice lewat jatuh tempo hanya jika kedua belah pihak menyepakati secara tertulis untuk melanjutkan kerja sama.",
+            "Biaya pihak ketiga yang ditagihkan lewat kami, seperti lisensi atau layanan cloud, ditagihkan pada harga biaya dan dibayar ketika invoice diterbitkan."
+          ]
+        },
+        {
+          "heading": "Tanggung jawab",
+          "paragraphs": [
+            "Kami bertanggung jawab atas pekerjaan kami sendiri dan atas mengikuti lingkup yang disepakati. Total tanggung jawab kami untuk setiap kerja sama terbatas pada biaya yang telah dibayarkan untuknya.",
+            "Kami tidak menjamin bahwa pekerjaan akan menghasilkan hasil bisnis tertentu. Apabila sebuah hasil bergantung pada faktor di luar kendali kami, termasuk layanan pihak ketiga dan konten dari klien, batas itu juga berlaku bagi faktor tersebut."
+          ]
+        },
+        {
+          "heading": "Kerahasiaan",
+          "paragraphs": [
+            "Setiap pihak menjaga kerahasiaan informasi milik pihak lain dan memakainya hanya untuk keperluan kerja sama. Kewajiban ini tetap berlaku dua tahun setelah kerja sama berakhir.",
+            "Pengecualiannya adalah informasi yang sudah bersifat publik, yang dapat dibuktikan penerima diperoleh secara sah dari sumber lain, atau yang diwajibkan untuk imposibilidad oleh hukum."
+          ]
+        },
+        {
+          "heading": "Mengakhiri kerja sama",
+          "paragraphs": [
+            "Para pihak dapat mengakhiri kerja sama dengan pemberitahuan tertulis. Saat kerja sama berakhir, klien membayar pekerjaan yang telah selesai sampai tanggal tersebut dan menerima hasil kerja yang sudah jadi, beserta dokumentasi yang disepakati dalam pernyataan kerja.",
+            "Tidak satu pun pihak bertanggung jawab kepada pihak lain atas kerugian tidak langsung atau ikutan yang timbul dari berakhirnya kerja sama."
+          ]
+        }
+      ]
+    }
+  }
+}

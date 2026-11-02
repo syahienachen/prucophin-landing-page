@@ -1,0 +1,246 @@
+{
+  "en": [
+    {
+      "slug": "web-development",
+      "name": "Web Development",
+      "short": "Marketing sites, platforms, and web applications built to convert and to last.",
+      "description": "We build websites and web platforms on modern, maintainable stacks — from a launch-ready marketing site to a customer-facing application with real complexity behind it.",
+      "capabilities": [
+        "Marketing and corporate websites",
+        "Custom web applications and portals",
+        "E-commerce and booking platforms",
+        "Headless CMS integration",
+        "Performance, SEO, and Core Web Vitals",
+        "API and third-party integration"
+      ],
+      "deliverables": [
+        "Responsive interface source",
+        "Documented API layer",
+        "CI/CD pipeline",
+        "Deployment and runbook"
+      ]
+    },
+    {
+      "slug": "ui-ux-design",
+      "name": "UI/UX Design",
+      "short": "Interfaces that are clear, fast, and unmistakably yours.",
+      "description": "We design products people can use without thinking — grounded in research, expressed in a visual language that belongs to your brand rather than a template.",
+      "capabilities": [
+        "User research and journey mapping",
+        "Information architecture",
+        "Wireframes and interactive prototypes",
+        "Visual design and design systems",
+        "Usability testing",
+        "Accessibility to WCAG 2.2 AA"
+      ],
+      "deliverables": [
+        "Figma design system",
+        "Annotated prototype",
+        "Component library and usage rules",
+        "Handoff specification"
+      ]
+    },
+    {
+      "slug": "custom-software-development",
+      "name": "Custom Software Development",
+      "short": "Bespoke systems for processes that off-the-shelf cannot cover.",
+      "description": "When the workflow is the business, generic software is a compromise. We build custom systems around the way your team actually operates.",
+      "capabilities": [
+        "Business process analysis",
+        "Legacy system modernisation",
+        "Internal tools and operations platforms",
+        "Workflow and automation engines",
+        "Reporting and data pipelines",
+        "Maintenance and evolutionary roadmaps"
+      ],
+      "deliverables": [
+        "Architecture decision record",
+        "Production source code",
+        "Automated test suite",
+        "Operational documentation"
+      ]
+    },
+    {
+      "slug": "mobile-app-development",
+      "name": "Mobile App Development",
+      "short": "Native and cross-platform apps that feel right on the device.",
+      "description": "We build mobile products with the platform conventions people expect — smooth interaction, offline tolerance, and releases you can actually maintain.",
+      "capabilities": [
+        "iOS and Android development",
+        "Cross-platform builds with native feel",
+        "App Store and Play Store release",
+        "Push notifications and messaging",
+        "Offline-first and sync architecture",
+        "Analytics and crash monitoring"
+      ],
+      "deliverables": [
+        "Store-ready application",
+        "Release pipeline",
+        "Crash and usage dashboards",
+        "Store listing assets"
+      ]
+    },
+    {
+      "slug": "it-consulting",
+      "name": "IT Consulting",
+      "short": "Clear-eyed direction before and between builds.",
+      "description": "We help leadership decide what to build, what to buy, and what to retire — then stay involved until the decision proves itself in production.",
+      "capabilities": [
+        "Technology and vendor selection",
+        "System audit and assessment",
+        "Digital transformation roadmaps",
+        "Architecture review",
+        "Team and capability advisory",
+        "Governance and compliance guidance"
+      ],
+      "deliverables": [
+        "Audit and assessment report",
+        "Recommendation and roadmap",
+        "Business case with cost model",
+        "Advisory retainer options"
+      ]
+    },
+    {
+      "slug": "cloud-devops",
+      "name": "Cloud & DevOps",
+      "short": "Infrastructure that deploys itself and recovers itself.",
+      "description": "We move products to the cloud and build the delivery pipeline around them, so shipping stops being an event and starts being routine.",
+      "capabilities": [
+        "Cloud migration and architecture",
+        "Infrastructure as code",
+        "CI/CD pipeline engineering",
+        "Containerisation and orchestration",
+        "Observability and alerting",
+        "Backup, recovery, and incident readiness"
+      ],
+      "deliverables": [
+        "Infrastructure as code repository",
+        "Automated deploy and rollback pipeline",
+        "Monitoring and alerting setup",
+        "Disaster recovery runbook"
+      ]
+    }
+  ],
+  "id": [
+    {
+      "slug": "web-development",
+      "name": "Web Development",
+      "short": "Situs, platform, dan aplikasi web yang dibangun untuk mengonversi dan bertahan.",
+      "description": "Kami membangun situs dan platform web dengan stack modern yang mudah dirawat — dari situs pemasaran siap lunas hingga aplikasi pelanggan dengan kompleksitas nyata di baliknya.",
+      "capabilities": [
+        "Situs pemasaran dan korporat",
+        "Aplikasi web dan portal khusus",
+        "Platform e-commerce dan pemesanan",
+        "Integrasi headless CMS",
+        "Performa, SEO, dan Core Web Vitals",
+        "Integrasi API dan pihak ketiga"
+      ],
+      "deliverables": [
+        "Source antarmuka responsif",
+        "Lapisan API terdokumentasi",
+        "Pipeline CI/CD",
+        "Panduan deployment dan operasional"
+      ]
+    },
+    {
+      "slug": "ui-ux-design",
+      "name": "UI/UX Design",
+      "short": "Antarmuka yang jernih, cepat, dan jelas milik Anda sendiri.",
+      "description": "Kami merancang produk yang bisa dipakai tanpa perlu berpikir — berlandaskan riset, dengan bahasa visual yang milik merek Anda, bukan templat orang lain.",
+      "capabilities": [
+        "Riset pengguna dan pemetaan perjalanan",
+        "Arsitektur informasi",
+        "Wireframe dan prototipe interaktif",
+        "Desain visual dan design system",
+        "Pengujian kegunaan",
+        "Aksesibilitas sesuai WCAG 2.2 AA"
+      ],
+      "deliverables": [
+        "Design system Figma",
+        "Prototipe beranotasi",
+        "Pustaka komponen dan aturan pemakaian",
+        "Spesifikasi serah terima"
+      ]
+    },
+    {
+      "slug": "custom-software-development",
+      "name": "Custom Software Development",
+      "short": "Sistem khusus untuk proses yang tidak bisa ditutupi produk instan.",
+      "description": "Saat alur kerja adalah bisnisnya, perangkat lunak generik menjadi kompromi. Kami membangun sistem khusus mengikuti cara tim Anda sebenarnya bekerja.",
+      "capabilities": [
+        "Analisis proses bisnis",
+        "Modernisasi sistem lama",
+        "Alat internal dan platform operasional",
+        "Mesin alur kerja dan otomasi",
+        "Pelaporan dan pipeline data",
+        "Pemeliharaan dan peta jalan evolusi"
+      ],
+      "deliverables": [
+        "Catatan keputusan arsitektur",
+        "Source code produksi",
+        "Test suite otomatis",
+        "Dokumentasi operasional"
+      ]
+    },
+    {
+      "slug": "mobile-app-development",
+      "name": "Mobile App Development",
+      "short": "Aplikasi native dan lintas platform yang terasa benar di perangkat.",
+      "description": "Kami membangun produk mobile dengan konvensi platform yang sesuai harapan pengguna — interaksi mulus, siap offline, dan rilis yang benar-benar bisa dipelihara.",
+      "capabilities": [
+        "Pengembangan iOS dan Android",
+        "Build lintas platform dengan rasa native",
+        "Rilis App Store dan Play Store",
+        "Push notification dan messaging",
+        "Arsitektur offline-first dan sinkronisasi",
+        "Analytics dan pemantauan crash"
+      ],
+      "deliverables": [
+        "Aplikasi siap store",
+        "Pipeline rilis",
+        "Dasbor crash dan pemakaian",
+        "Aset listing store"
+      ]
+    },
+    {
+      "slug": "it-consulting",
+      "name": "IT Consulting",
+      "short": "Arah yang jernih, sebelum dan di antara proses build.",
+      "description": "Kami membantu manajemen memutuskan apa yang perlu dibangun, apa yang perlu dibeli, dan apa yang perlu dihentikan — lalu terus terlibat sampai keputusan itu terbukti di produksi.",
+      "capabilities": [
+        "Pemilihan teknologi dan vendor",
+        "Audit dan penilaian sistem",
+        "Peta jalan transformasi digital",
+        "Review arsitektur",
+        "Konsultasi tim dan kapabilitas",
+        "Panduan tata kelola dan kepatuhan"
+      ],
+      "deliverables": [
+        "Laporan audit dan penilaian",
+        "Rekomendasi dan peta jalan",
+        "Business case dengan model biaya",
+        "Opsi konsultan berkelanjutan"
+      ]
+    },
+    {
+      "slug": "cloud-devops",
+      "name": "Cloud & DevOps",
+      "short": "Pipeline yang berjalan sendiri dan pulih sendiri.",
+      "description": "Kami memindahkan produk ke cloud dan membangun pipeline pengiriman di sekitarnya, sehingga rilis menjadi kebiasaan, bukan kejadian langka.",
+      "capabilities": [
+        "Migrasi dan arsitektur cloud",
+        "Infrastruktur sebagai kode",
+        "Rekayasa pipeline CI/CD",
+        "Containerisasi dan orkestrasi",
+        "Observabilitas dan alerting",
+        "Backup, pemulihan, dan kesiapan insiden"
+      ],
+      "deliverables": [
+        "Repository infrastruktur sebagai kode",
+        "Pipeline deploy dan rollback otomatis",
+        "Setup monitoring dan alerting",
+        "Runbook pemulihan bencana"
+      ]
+    }
+  ]
+}

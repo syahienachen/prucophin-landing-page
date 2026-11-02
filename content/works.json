@@ -1,0 +1,138 @@
+{
+  "en": [
+    {
+      "slug": "retail-commerce-platform",
+      "client": "Regional Retail Group",
+      "title": "Commerce, built to scale",
+      "summary": "Replaced a legacy storefront with a modular platform that handles regional pricing, stock, and checkout without a rewrite.",
+      "services": [
+        "web-development",
+        "cloud-devops"
+      ],
+      "year": "2024"
+    },
+    {
+      "slug": "patient-portal",
+      "client": "Healthcare Network",
+      "title": "Care that starts sooner",
+      "summary": "Design and build of an accessible portal covering appointments, records, and follow-up — adopted across eleven clinics.",
+      "services": [
+        "ui-ux-design",
+        "custom-software-development"
+      ],
+      "year": "2024"
+    },
+    {
+      "slug": "logistics-operations",
+      "client": "Logistics Operator",
+      "title": "Field operations, live",
+      "summary": "A mobile-first operations tool replacing clipboard workflows, with live tracking for depot and field teams.",
+      "services": [
+        "mobile-app-development",
+        "custom-software-development"
+      ],
+      "year": "2023"
+    },
+    {
+      "slug": "cloud-migration",
+      "client": "Financial Services Startup",
+      "title": "Cloud, zero downtime",
+      "summary": "Infrastructure as code, automated delivery, and an observability stack that made releases routine for a growing team.",
+      "services": [
+        "cloud-devops",
+        "it-consulting"
+      ],
+      "year": "2023"
+    },
+    {
+      "slug": "learning-platform",
+      "client": "Education Group",
+      "title": "Learning that lands",
+      "summary": "Course delivery, assessment, and reporting rebuilt around how learners actually progress.",
+      "services": [
+        "web-development",
+        "ui-ux-design"
+      ],
+      "year": "2022"
+    },
+    {
+      "slug": "logistics-visibility",
+      "client": "Manufacturing Group",
+      "title": "Plant to shelf, visible",
+      "summary": "A custom operations platform unifying production, inventory, and distribution reporting.",
+      "services": [
+        "custom-software-development",
+        "it-consulting"
+      ],
+      "year": "2022"
+    }
+  ],
+  "id": [
+    {
+      "slug": "retail-commerce-platform",
+      "client": "Grup Ritel Regional",
+      "title": "Commerce, siap tumbuh",
+      "summary": "Mengganti storefront lama dengan platform modular yang menangani harga, stok, dan checkout per wilayah tanpa perlu penulisan ulang.",
+      "services": [
+        "web-development",
+        "cloud-devops"
+      ],
+      "year": "2024"
+    },
+    {
+      "slug": "patient-portal",
+      "client": "Jaringan Kesehatan",
+      "title": "Layanan yang lebih awal",
+      "summary": "Desain dan pembangunan portal aksesibel untuk janji temu, rekam medis, dan tindak lanjut — dipakai di sebelas klinik.",
+      "services": [
+        "ui-ux-design",
+        "custom-software-development"
+      ],
+      "year": "2024"
+    },
+    {
+      "slug": "logistics-operations",
+      "client": "Operator Logistik",
+      "title": "Operasional lapangan",
+      "summary": "Alat operasional mobile-first menggantikan alur kerja berbasis kertas, dengan pelacakan langsung untuk tim depot dan lapangan.",
+      "services": [
+        "mobile-app-development",
+        "custom-software-development"
+      ],
+      "year": "2023"
+    },
+    {
+      "slug": "cloud-migration",
+      "client": "Startup Layanan Keuangan",
+      "title": "Cloud, tanpa jeda",
+      "summary": "Infrastruktur sebagai kode, pengiriman otomatis, dan stack observabilitas yang membuat rilis menjadi hal rutin bagi tim yang tumbuh.",
+      "services": [
+        "cloud-devops",
+        "it-consulting"
+      ],
+      "year": "2023"
+    },
+    {
+      "slug": "learning-platform",
+      "client": "Grup Pendidikan",
+      "title": "Belajar yang melekat",
+      "summary": "Penyampaian materi, asesmen, dan pelaporan dibangun ulang mengikuti cara peserta belajar sebenarnya.",
+      "services": [
+        "web-development",
+        "ui-ux-design"
+      ],
+      "year": "2022"
+    },
+    {
+      "slug": "logistics-visibility",
+      "client": "Grup Manufaktur",
+      "title": "Pabrik ke etalase, terlihat",
+      "summary": "Platform operasional khusus yang menyatukan produksi, inventori, dan pelaporan distribusi.",
+      "services": [
+        "custom-software-development",
+        "it-consulting"
+      ],
+      "year": "2022"
+    }
+  ]
+}

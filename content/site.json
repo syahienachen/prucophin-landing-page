@@ -1,0 +1,536 @@
+{
+  "en": {
+    "brand": {
+      "name": "PRUCOPHIN",
+      "tagline": "Think Wisely. Build Meaningfully."
+    },
+    "nav": {
+      "links": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Services",
+          "href": "/services"
+        },
+        {
+          "label": "Works",
+          "href": "/works"
+        },
+        {
+          "label": "Insights",
+          "href": "/insights"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "cta": {
+        "label": "Start a Project",
+        "href": "/contact"
+      },
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "hero": {
+      "title": "Ideas into reality. Technology into impact.",
+      "description": "We partner with businesses to design, develop, and deliver meaningful digital solutions that drive growth and create lasting value.",
+      "primaryCta": {
+        "label": "Start a Project",
+        "href": "/contact"
+      },
+      "secondaryCta": {
+        "label": "Explore Services",
+        "href": "/services"
+      }
+    },
+    "matcher": {
+      "heading": "Which model fits?",
+      "hint": "Three questions. One answer.",
+      "recommended": "Best fit",
+      "questions": [
+        {
+          "text": "Is the scope of the work already defined?",
+          "yes": "Yes",
+          "no": "Not yet"
+        },
+        {
+          "text": "Does it have to keep moving after launch?",
+          "yes": "Yes",
+          "no": "No"
+        },
+        {
+          "text": "Is there a system already running that needs looking after?",
+          "yes": "Yes",
+          "no": "No"
+        }
+      ]
+    },
+    "headings": {
+      "services": "Six disciplines, one partner.",
+      "works": "Work we can show.",
+      "industries": "The sectors we know.",
+      "engagement": "Three ways to work together.",
+      "testimonials": "In their words.",
+      "faq": "Straight answers."
+    },
+    "about": {
+      "heading": "The name is the method.",
+      "intro": "PRUCOPHIN is not a word we wrote for the logo. It is the way we work, and it is written into every engagement we take.",
+      "philosophy": [
+        {
+          "pair": "PRU",
+          "word": "Strategic Wisdom",
+          "note": "We start from the decision, not the code."
+        },
+        {
+          "pair": "CO",
+          "word": "Deep Understanding",
+          "note": "We learn the business before we learn the stack."
+        },
+        {
+          "pair": "PH",
+          "word": "Human-Centered",
+          "note": "Every screen is judged by the person using it."
+        },
+        {
+          "pair": "IN",
+          "word": "Continuous Innovation",
+          "note": "The work keeps moving after it launches."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Strategy first. Craft always.",
+      "description": "Every engagement starts with a problem worth solving. We pair strategic thinking with hands-on engineering so the work survives contact with reality — and keeps creating value after launch.",
+      "pillars": [
+        {
+          "title": "Scope in writing",
+          "description": "Every engagement opens with a written scope, a fixed commercial envelope, and a definition of done that everybody signs."
+        },
+        {
+          "title": "A named senior team",
+          "description": "The people you meet in the first meeting are the people who do the work. No rotating bench, no handover to a stranger."
+        },
+        {
+          "title": "Handed over whole",
+          "description": "Code, documentation, tests and pipelines are yours from the first day. There is nothing left to unlock later."
+        }
+      ],
+      "stats": [
+        {
+          "value": "6",
+          "label": "Core service lines"
+        },
+        {
+          "value": "3",
+          "label": "Engagement models"
+        },
+        {
+          "value": "2",
+          "label": "Languages served"
+        },
+        {
+          "value": "100%",
+          "label": "Human-led delivery"
+        }
+      ]
+    },
+    "whyChooseUs": {
+      "title": "Why teams choose PRUCOPHIN",
+      "items": [
+        {
+          "title": "Senior attention, not rotating juniors",
+          "description": "The people who scope your work are the people who deliver it."
+        },
+        {
+          "title": "Transparent delivery",
+          "description": "Weekly visibility into progress, decisions, and what is genuinely at risk."
+        },
+        {
+          "title": "Built to be handed over",
+          "description": "Documentation, tests, and a codebase your own team can own without us."
+        },
+        {
+          "title": "Long-term thinking",
+          "description": "We optimize for the second and third year of the product, not just the launch."
+        }
+      ],
+      "headingLines": [
+        "Why teams",
+        "choose",
+        "PRUCOPHIN"
+      ],
+      "lead": "We are a small senior team. The people who scope your work are the people who deliver it, and the handover is written to be used without us."
+    },
+    "process": {
+      "title": "How we work",
+      "description": "A predictable path from first conversation to a product that ships.",
+      "steps": [
+        {
+          "title": "Discover",
+          "description": "We map the problem, the people, and the success criteria before anyone opens a design file."
+        },
+        {
+          "title": "Define",
+          "description": "Scope, architecture, and roadmap agreed in writing, with the trade-offs made explicit."
+        },
+        {
+          "title": "Design",
+          "description": "Interface and system design produced in tight loops, reviewed with you every week."
+        },
+        {
+          "title": "Build",
+          "description": "Iterative delivery in short cycles, with working software at the end of each one."
+        },
+        {
+          "title": "Launch",
+          "description": "Release, handover, and a team that knows how to run what we built."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Tell us what you are building.",
+      "description": "Share a few details and we will come back with an honest read on scope, timeline, and whether we are the right partner.",
+      "form": {
+        "name": "Name",
+        "namePlaceholder": "Your full name",
+        "email": "Business email",
+        "emailPlaceholder": "you@company.com",
+        "company": "Company",
+        "companyPlaceholder": "Company or organisation",
+        "services": "Required services",
+        "servicesPlaceholder": "Select the services you need",
+        "engagement": "Engagement model",
+        "engagementPlaceholder": "How would you like to work together?",
+        "budget": "Budget",
+        "budgetPlaceholder": "Indicative budget range",
+        "timeline": "Timeline",
+        "timelinePlaceholder": "Target start or launch date",
+        "description": "Project description",
+        "descriptionPlaceholder": "What are you trying to achieve, and what does success look like?",
+        "submit": "Send inquiry",
+        "submitting": "Sending…",
+        "successTitle": "Thank you — we have your inquiry.",
+        "successBody": "Our team will review the details and get back to you shortly.",
+        "errorBody": "Something went wrong while sending. Please try again, or email us directly.",
+        "required": "Required",
+        "emailError": "Enter a valid email address.",
+        "requiredError": "This field is required.",
+        "mailNotice": "Your email app is open with these details filled in. Press send, and a person from our team replies within two working days.",
+        "charactersLeft": "{n} characters left"
+      },
+      "budgetOptions": [
+        "Under $10k",
+        "$10k – $30k",
+        "$30k – $75k",
+        "$75k – $150k",
+        "Over $150k",
+        "Not yet defined"
+      ],
+      "timelineOptions": [
+        "As soon as possible",
+        "Within 1–2 months",
+        "Within 3–6 months",
+        "More than 6 months",
+        "Exploratory"
+      ],
+      "direct": {
+        "email": "hello@prucophin.com",
+        "note": "Every inquiry is read by the person who would do the work, and answered within two working days.",
+        "reply": "Two working days."
+      }
+    },
+    "footer": {
+      "description": "A creative technology and IT solutions partner for businesses that intend to build things that last.",
+      "explore": "Explore",
+      "services": "Services",
+      "contactHeading": "Have a project in mind?",
+      "contactCta": "Start a conversation",
+      "legal": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms"
+        }
+      ],
+      "copyright": "PRUCOPHIN. All rights reserved."
+    }
+  },
+  "id": {
+    "brand": {
+      "name": "PRUCOPHIN",
+      "tagline": "Berpikir Cerdas. Membangun Bermakna."
+    },
+    "nav": {
+      "links": [
+        {
+          "label": "Beranda",
+          "href": "/"
+        },
+        {
+          "label": "Tentang",
+          "href": "/about"
+        },
+        {
+          "label": "Layanan",
+          "href": "/services"
+        },
+        {
+          "label": "Karya",
+          "href": "/works"
+        },
+        {
+          "label": "Wawasan",
+          "href": "/insights"
+        },
+        {
+          "label": "Kontak",
+          "href": "/contact"
+        }
+      ],
+      "cta": {
+        "label": "Mari Mulai Project",
+        "href": "/contact"
+      },
+      "openMenu": "Buka menu",
+      "closeMenu": "Tutup menu"
+    },
+    "hero": {
+      "title": "Dari ide menjadi nyata. Teknologi yang membawa dampak.",
+      "description": "Kami bermitra dengan bisnis untuk merancang, mengembangkan, dan menghadirkan solusi digital yang mendorong pertumbuhan serta menciptakan nilai berkelanjutan.",
+      "primaryCta": {
+        "label": "Mari Mulai Project",
+        "href": "/contact"
+      },
+      "secondaryCta": {
+        "label": "Jelajahi Layanan",
+        "href": "/services"
+      }
+    },
+    "matcher": {
+      "heading": "Model mana yang cocok?",
+      "hint": "Tiga pertanyaan. Satu jawaban.",
+      "recommended": "Paling cocok",
+      "questions": [
+        {
+          "text": "Apakah lingkup pekerjaannya sudah terdefinisi?",
+          "yes": "Sudah",
+          "no": "Belum"
+        },
+        {
+          "text": "Apakah pekerjaannya harus terus berjalan setelah peluncuran?",
+          "yes": "Ya",
+          "no": "Tidak"
+        },
+        {
+          "text": "Apakah ada sistem yang sudah berjalan dan perlu dirawat?",
+          "yes": "Ya",
+          "no": "Tidak"
+        }
+      ]
+    },
+    "headings": {
+      "services": "Enam bidang, satu mitra.",
+      "works": "Karya yang bisa kami tampilkan.",
+      "industries": "Sektor yang kami pahami.",
+      "engagement": "Tiga cara untuk bekerja bersama.",
+      "testimonials": "Menurut mereka.",
+      "faq": "Jawaban langsung."
+    },
+    "about": {
+      "heading": "Namanya adalah metodenya.",
+      "intro": "PRUCOPHIN bukan sekadar kata yang kami buat untuk logo. Ini cara kami bekerja, dan itu tertanam di setiap kerja sama yang kami ambil.",
+      "philosophy": [
+        {
+          "pair": "PRU",
+          "word": "Kecakapan Strategis",
+          "note": "Kami mulai dari keputusannya, bukan dari kodenya."
+        },
+        {
+          "pair": "CO",
+          "word": "Pemahaman Mendalam",
+          "note": "Kami memahami bisnisnya sebelum menyentuh kodenya."
+        },
+        {
+          "pair": "PH",
+          "word": "Berpusat pada Manusia",
+          "note": "Setiap layar dinilai oleh orang yang memakainya."
+        },
+        {
+          "pair": "IN",
+          "word": "Inovasi Berkelanjutan",
+          "note": "Karya tetap bergerak setelah peluncuran."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Strategi dulu. Kriya selalu.",
+      "description": "Setiap kerja sama dimulai dari masalah yang layak diselesaikan. Kami memadukan berpikir strategis dengan rekayasa praktis agar karya bertahan menghadapi kenyataan — dan terus menciptakan nilai setelah peluncuran.",
+      "pillars": [
+        {
+          "title": "Ruang lingkup tertulis",
+          "description": "Setiap kerja sama dibuka dengan ruang lingkup tertulis, anggaran yang pasti, dan definisi selesai yang ditandatangani semua pihak."
+        },
+        {
+          "title": "Tim senior bernama",
+          "description": "Orang-orang yang Anda temui di rapat pertama adalah orang yang mengerjakan pekerjaannya. Tidak ada bangku yang berganti, tidak ada serah terima kepada orang asing."
+        },
+        {
+          "title": "Diserahkan utuh",
+          "description": "Kode, dokumentasi, pengujian, dan pipeline menjadi milik Anda sejak hari pertama. Tidak ada yang harus dibuka belakangan."
+        }
+      ],
+      "stats": [
+        {
+          "value": "6",
+          "label": "Layanan inti"
+        },
+        {
+          "value": "3",
+          "label": "Model engagement"
+        },
+        {
+          "value": "2",
+          "label": "Bahasa yang dilayani"
+        },
+        {
+          "value": "100%",
+          "label": "Dikerjakan manusia"
+        }
+      ]
+    },
+    "whyChooseUs": {
+      "title": "Mengapa tim memilih PRUCOPHIN",
+      "items": [
+        {
+          "title": "Perhatian senior, bukan tim berganti",
+          "description": "Orang yang menyusun lingkup kerja Anda adalah orang yang mengerjakannya."
+        },
+        {
+          "title": "Pengiriman yang transparan",
+          "description": "Visibilitas mingguan atas kemajuan, keputusan, dan apa yang benar-benar berisiko."
+        },
+        {
+          "title": "Dibangun untuk diserahkan",
+          "description": "Dokumentasi, pengujian, dan basis kode yang bisa dikelola sendiri oleh tim Anda tanpa bergantung pada kami."
+        },
+        {
+          "title": "Berpikir jangka panjang",
+          "description": "Kami mengoptimasi untuk tahun kedua dan ketiga produk, bukan sekadar hari peluncuran."
+        }
+      ],
+      "headingLines": [
+        "Mengapa tim",
+        "memilih",
+        "PRUCOPHIN"
+      ],
+      "lead": "Kami tim senior yang kecil. Orang yang menyusun lingkup kerja Anda adalah orang yang mengerjakannya, dan serah terima ditulis agar bisa dipakai tanpa kami."
+    },
+    "process": {
+      "title": "Cara kami bekerja",
+      "description": "Jalur yang dapat diprediksi dari percakapan pertama hingga produk yang benar-benar rilis.",
+      "steps": [
+        {
+          "title": "Menyelidiki",
+          "description": "Kami memetakan masalah, orangnya, dan kriteria sukses sebelum ada file desain yang dibuka."
+        },
+        {
+          "title": "Menentukan",
+          "description": "Lingkup, arsitektur, dan peta jalan disepakati secara tertulis, dengan trade-off dinyatakan terbuka."
+        },
+        {
+          "title": "Merancang",
+          "description": "Antarmuka dan desain sistem dikerjakan dalam putaran ketat, ditinjau bersama Anda setiap minggu."
+        },
+        {
+          "title": "Membangun",
+          "description": "Pengiriman iteratif dalam siklus pendek, dengan perangkat lunak yang berfungsi di akhir setiap siklus."
+        },
+        {
+          "title": "Meluncurkan",
+          "description": "Rilis, serah terima, dan tim yang memahami cara menjalankan apa yang kami bangun."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Ceritakan yang Anda bangun.",
+      "description": "Bagikan beberapa detail dan kami akan kembali dengan gambaran jujur soal lingkup, jadwal, serta apakah kami adalah mitra yang tepat.",
+      "form": {
+        "name": "Nama",
+        "namePlaceholder": "Nama lengkap Anda",
+        "email": "Email bisnis",
+        "emailPlaceholder": "anda@perusahaan.com",
+        "company": "Perusahaan",
+        "companyPlaceholder": "Nama perusahaan atau organisasi",
+        "services": "Layanan yang dibutuhkan",
+        "servicesPlaceholder": "Pilih layanan yang Anda perlukan",
+        "engagement": "Model engagement",
+        "engagementPlaceholder": "Bagaimana Anda ingin bekerja sama?",
+        "budget": "Anggaran",
+        "budgetPlaceholder": "Rentang anggaran indikatif",
+        "timeline": "Jadwal",
+        "timelinePlaceholder": "Tanggal mulai atau rilis yang dituju",
+        "description": "Deskripsi project",
+        "descriptionPlaceholder": "Apa yang ingin Anda capai, dan seperti apa definisi suksesnya?",
+        "submit": "Kirim pertanyaan",
+        "submitting": "Mengirim…",
+        "successTitle": "Terima kasih — pertanyaan Anda kami terima.",
+        "successBody": "Tim kami akan meninjau detailnya dan segera menghubungi Anda.",
+        "errorBody": "Terjadi kesalahan saat mengirim. Silakan coba lagi, atau kirim email langsung kepada kami.",
+        "required": "Wajib",
+        "emailError": "Masukkan alamat email yang valid.",
+        "requiredError": "Kolom ini wajib diisi.",
+        "mailNotice": "Aplikasi email Anda terbuka dengan detail yang sudah terisi. Tekan kirim, dan anggota tim kami membalas dalam dua hari kerja.",
+        "charactersLeft": "Sisa {n} karakter"
+      },
+      "budgetOptions": [
+        "Di bawah $10k",
+        "$10k – $30k",
+        "$30k – $75k",
+        "$75k – $150k",
+        "Di atas $150k",
+        "Belum ditentukan"
+      ],
+      "timelineOptions": [
+        "Secepat mungkin",
+        "Dalam 1–2 bulan",
+        "Dalam 3–6 bulan",
+        "Lebih dari 6 bulan",
+        "Masih eksplorasi"
+      ],
+      "direct": {
+        "email": "hello@prucophin.com",
+        "note": "Setiap pertanyaan dibaca oleh orang yang akan mengerjakan pekerjaannya, dan dibalas dalam dua hari kerja.",
+        "reply": "Dua hari kerja."
+      }
+    },
+    "footer": {
+      "description": "Mitra teknologi kreatif dan solusi IT untuk bisnis yang niat membangun sesuatu yang bertahan.",
+      "explore": "Jelajahi",
+      "services": "Layanan",
+      "contactHeading": "Punya ide project?",
+      "contactCta": "Mulai percakapan",
+      "legal": [
+        {
+          "label": "Kebijakan Privasi",
+          "href": "/privacy"
+        },
+        {
+          "label": "Syarat & Ketentuan",
+          "href": "/terms"
+        }
+      ],
+      "copyright": "PRUCOPHIN. Seluruh hak cipta dilindungi."
+    }
+  }
+}

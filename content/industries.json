@@ -1,0 +1,22 @@
+{
+  "en": [
+    { "name": "Finance & Fintech", "note": "Secure platforms, reporting, and integrations." },
+    { "name": "Healthcare", "note": "Care journeys and patient-facing services." },
+    { "name": "Retail & E-commerce", "note": "Storefronts, catalogues, and order flows." },
+    { "name": "Manufacturing & Logistics", "note": "Operations platforms and field visibility." },
+    { "name": "Education", "note": "Learning platforms and enrolment journeys." },
+    { "name": "Property & Real Estate", "note": "Listings, portals, and lead systems." },
+    { "name": "Media & Entertainment", "note": "Content platforms and publishing tools." },
+    { "name": "Energy & Utilities", "note": "Field operations and monitoring systems." }
+  ],
+  "id": [
+    { "name": "Keuangan & Fintech", "note": "Platform aman, pelaporan, dan integrasi." },
+    { "name": "Kesehatan", "note": "Perjalanan layanan dan layanan bagi pasien." },
+    { "name": "Ritel & E-commerce", "note": "Toko online, katalog, dan alur pesanan." },
+    { "name": "Manufaktur & Logistik", "note": "Platform operasional dan visibilitas lapangan." },
+    { "name": "Pendidikan", "note": "Platform belajar dan proses pendaftaran." },
+    { "name": "Properti & Real Estat", "note": "Listing, portal, dan sistem leads." },
+    { "name": "Media & Hiburan", "note": "Platform konten dan alat publikasi." },
+    { "name": "Energi & Utilitas", "note": "Operasional lapangan dan sistem pemantauan." }
+  ]
+}

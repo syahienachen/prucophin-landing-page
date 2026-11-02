@@ -1,0 +1,42 @@
+{
+  "en": [
+    {
+      "quote": "They asked harder questions about our business than our own board did, and the product that came out of it is the first thing we have shipped that our customers stopped complaining about.",
+      "role": "Head of Digital",
+      "company": "Regional Retail Group",
+      "mark": "RR"
+    },
+    {
+      "quote": "What stood out was the handoff. We got documentation, tests, and a team that answered questions a year after launch. That is rare.",
+      "role": "CTO",
+      "company": "Healthcare Network",
+      "mark": "HN"
+    },
+    {
+      "quote": "Our releases went from monthly and stressful to weekly and boring. That change alone paid for the engagement.",
+      "role": "VP Engineering",
+      "company": "Fintech Startup",
+      "mark": "FS"
+    }
+  ],
+  "id": [
+    {
+      "quote": "Mereka bertanya lebih dalam tentang bisnis kami daripada board kami sendiri, dan produk yang dihasilkan adalah pertama yang launching tanpa memicu keluhan pelanggan.",
+      "role": "Head of Digital",
+      "company": "Grup Ritel Regional",
+      "mark": "GRR"
+    },
+    {
+      "quote": "Yang paling menonjol adalah serah terima. Kami menerima dokumentasi, pengujian, dan tim yang masih menjawab pertanyaan setahun setelah peluncuran. Itu jarang terjadi.",
+      "role": "CTO",
+      "company": "Jaringan Kesehatan",
+      "mark": "JK"
+    },
+    {
+      "quote": "Rilisan kami berubah dari bulanan dan penuh tekanan menjadi mingguan dan tanpa drama. Perubahan itu saja sudah menutup biaya kerja sama ini.",
+      "role": "VP Engineering",
+      "company": "Startup Fintech",
+      "mark": "SF"
+    }
+  ]
+}

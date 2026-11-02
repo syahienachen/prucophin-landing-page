@@ -1,0 +1,110 @@
+{
+  "en": [
+    {
+      "slug": "the-cost-of-a-rewrite",
+      "title": "The real cost of a rewrite",
+      "date": "2026-09-18",
+      "readTime": "6 min",
+      "category": "Engineering",
+      "excerpt": "A rewrite is the most expensive word in software. It is also, sometimes, the cheapest thing you can buy. The difference is almost never the code.",
+      "body": [
+        "Teams reach for the word rewrite when a product has become hard to change. It is a reasonable instinct and an expensive reflex. A rewrite puts a year of work between you and the thing your customers use today, and it removes the two resources that actually make software cheaper to build: the existing system's edge cases, and the people who know them.",
+        "The honest test is not how old the code is. It is how much of the code still carries a decision that only someone who left the company understands. Measure that, and you will usually find that five per cent of the codebase holds ninety per cent of the risk. That five per cent is worth rewriting. The rest is worth maintaining, and the difference between those two decisions is where most of the budget goes.",
+        "The alternative that keeps the option open is strangulation: build the new thing beside the old one, move one workflow at a time, and let the old system earn its retirement. It is slower to start and much faster to stop."
+      ]
+    },
+    {
+      "slug": "designing-for-the-person-who-is-busy",
+      "title": "Designing for the person who is busy",
+      "date": "2026-08-05",
+      "readTime": "5 min",
+      "category": "Design",
+      "excerpt": "Most interfaces are designed for a person with time to think. Your users have a job to finish and somewhere else to be.",
+      "body": [
+        "Ask a product team what their user does on the screen and they describe a sequence of steps. Ask the people who actually use it and they describe one thing they came to do, and the fact that everything else on the page is in the way.",
+        "That gap is where interface design quietly fails. Every screen carries a menu, a filter, a notification and a footer link, and each one asks for a decision. The screen with the fewest decisions is usually the one that gets finished, regardless of how many features it contains.",
+        "The practical version of this is unglamorous: put the one action on the screen where the thumb is, make the consequence of a wrong tap obvious, and let everything else wait for a second tap. Design for the interruption, because the interruption is the normal case."
+      ]
+    },
+    {
+      "slug": "cloud-cost-is-a-design-problem",
+      "title": "Cloud cost is a design problem",
+      "date": "2026-06-27",
+      "readTime": "7 min",
+      "category": "DevOps",
+      "excerpt": "Nobody sets out to build an expensive system. It happens in small decisions, none of which look expensive on their own.",
+      "body": [
+        "The usual story about a runaway cloud bill is a traffic spike, or a storage bucket nobody remembered. Those happen, but they are not the main cause. The main cause is a design that treats every request as if it were unique.",
+        "A stateless service that recomputes the same answer for every one of a hundred simultaneous visitors is not wrong. It is just an invitation, and the invitation is always answered. Caching, batching and a deliberate queue are boring answers to a boring problem, and they are decided at design time, not at invoice time.",
+        "The other half is ownership. A bill without a named owner is a bill without a design. One team, one monthly number, one page of explanation, and the cost conversation stops being an incident and starts being a decision."
+      ]
+    },
+    {
+      "slug": "handover-is-a-deliverable",
+      "title": "Handover is a deliverable",
+      "date": "2026-05-09",
+      "readTime": "4 min",
+      "category": "Practice",
+      "excerpt": "The last week of a project is not a formality. It is the part your client will remember when they decide whether to work with you again.",
+      "body": [
+        "A codebase without documentation is a liability that the client has to pay for. Nobody signs a contract hoping never to touch the system again, but that is exactly how a project without a proper handover ends up: two years later, one person understands it, and that person has left.",
+        "A handover is three things. A runbook that says how to deploy, roll back and restore. A map of the system that says what talks to what and why it was done that way. And a session with the people who will own it, while you are still there to answer the obvious questions.",
+        "None of it is glamorous and all of it is what separates a finished project from a project that is merely running."
+      ]
+    }
+  ],
+  "id": [
+    {
+      "slug": "the-cost-of-a-rewrite",
+      "title": "Biaya nyata dari menulis ulang",
+      "date": "2026-09-18",
+      "readTime": "6 mnt",
+      "category": "Rekayasa",
+      "excerpt": "Menulis ulang adalah kata termahal dalam perangkat lunak. Kadang, justru itu yang paling murah untuk dibeli. Bedanya hampir tidak pernah pada kodenya.",
+      "body": [
+        "Tim biasanya menyebut kata menulis ulang ketika sebuah produk sudah sulit diubah. Itu naluri yang wajar, namun juga respons yang mahal. Menulis ulang menyisipkan setahun pekerjaan antara Anda dan hal yang sekarang dipakai pelanggan, dan ia menghapus dua sumber daya yang sebenarnya membuat perangkat lunak lebih murah untuk dibangun: kasus-kasus tepi dari sistem yang sudah ada, dan orang-orang yang memahaminya.",
+        "Pengujian yang jujur bukan soal seberapa tua kodenya. Pertanyaannya adalah berapa banyak kode yang masih memuat keputusan yang hanya dipahami orang yang sudah meninggalkan perusahaan. Ukur itu, dan biasanya Anda akan menemukan bahwa lima per sentosa kode menyimpan sembilan puluh per sentosa risikonya. Lima per sentosa itu layak ditulis ulang. Sisanya layak dirawat, dan di situlah sebagian besar anggaran sebenarnya habis.",
+        "Alternatif yang menjaga pilihan tetap terbuka adalah pendekatan strangler: bangun yang baru di samping yang lama, pindahkan satu alur kerja pada satu waktu, dan biarkan sistem lama mengundurkan diri. Lebih lambat untuk memulai, tetapi jauh lebih cepat untuk berhenti."
+      ]
+    },
+    {
+      "slug": "designing-for-the-person-who-is-busy",
+      "title": "Merancang untuk orang yang sibuk",
+      "date": "2026-08-05",
+      "readTime": "5 mnt",
+      "category": "Desain",
+      "excerpt": "Sebagian besar antarmuka dirancang untuk orang yang punya waktu berpikir. Pengguna Anda punya pekerjaan yang harus diselesaikan dan tempat lain untuk menuju.",
+      "body": [
+        "Tanyakan sebuah tim produk apa yang dilakukan pengguna di layar, dan mereka akan menjelaskan rangkaian langkah. Tanyakan orang-orang yang benar-benar memakainya, dan mereka akan menjelaskan satu hal yang ingin diselesaikan, beserta kenyataan bahwa semua hal lain di halaman itu menghalangi.",
+        "Di situlah desain antarmuka diam-diam gagal. Setiap layar membawa menu, filter, notifikasi, dan tautan footer, dan masing-masing meminta sebuah keputusan. Layar dengan keputusan paling sedikit biasanya yang selesai dikerjakan, berapa pun fitur yang dibawanya.",
+        "Versi praktisnya membosankan: letakkan satu aksi utama di layar tempat jempol berada, buat konsekuensi dari ketukan salah menjadi jelas, dan biarkan yang lain menunggu satu ketukan tambahan. Rancang untuk gangguan, karena gangguan adalah kasus yang wajar."
+      ]
+    },
+    {
+      "slug": "cloud-cost-is-a-design-problem",
+      "title": "Biaya cloud adalah masalah desain",
+      "date": "2026-06-27",
+      "readTime": "7 mnt",
+      "category": "DevOps",
+      "excerpt": "Tidak ada yang sengaja membangun sistem mahal. Hal itu terjadi melalui keputusan-keputusan kecil, yang satu pun tidak terlihat mahal saat diambil.",
+      "body": [
+        "Kisah yang biasa tentang tagihan cloud yang membengkak adalah lonjakan trafik, atau ember penyimpanan yang terlupakan. Itu memang terjadi, tetapi bukan penyebab utamanya. Penyebab utamanya adalah desain yang memperlakukan setiap permintaan seolah unik.",
+        "Layanan tanpa status yang menghitung ulang jawaban yang sama untuk seratus pengunjung sekaligus tidak salah. Ia hanya undangan, dan undangan selalu dijawab. Cache, batching, dan antrean yang disengaja adalah jawaban yang membosankan atas masalah yang membosankan, dan semuanya diputuskan pada saat desain, bukan saat tagihan datang.",
+        "Separuh lainnya adalah kepemilikan. Tagihan tanpa penanggung jawab adalah tagihan tanpa desain. Satu tim, satu angka bulanan, satu halaman penjelasan, dan percakapan biaya berhenti menjadi insiden dan menjadi keputusan."
+      ]
+    },
+    {
+      "slug": "handover-is-a-deliverable",
+      "title": "Serah terima adalah hasil kerja",
+      "date": "2026-05-09",
+      "readTime": "4 mnt",
+      "category": "Praktik",
+      "excerpt": "Minggu terakhir sebuah proyek bukan formalitas. Itu bagian yang akan diingat klien saat mereka memutuskan apakah akan bekerja sama lagi.",
+      "body": [
+        "Basis kode tanpa dokumentasi adalah beban yang harus dibayar klien. Tidak ada yang menandatangani kontrak dengan harapan tak akan pernah menyentuh sistem itu lagi, tetapi itulah persis yang terjadi pada proyek tanpa serah terima yang benar: dua tahun kemudian, satu orang memahaminya, dan orang itu sudah pergi.",
+        "Serah terima punya tiga bagian. Runbook yang menjelaskan cara deploy, rollback, dan pemulihan. Peta sistem yang menunjukkan apa terhubung dengan apa, dan mengapa itu dibuat seperti itu. Dan sesi bersama orang-orang yang akan mengambil alih sistem itu, selagi Anda masih ada untuk menjawab pertanyaan yang sudah jelas.",
+        "Tak satu pun dari itu glamor, dan semuanya yang membedakan proyek yang selesai dari proyek yang hanya berjalan."
+      ]
+    }
+  ]
+}

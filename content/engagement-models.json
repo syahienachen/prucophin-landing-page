@@ -1,0 +1,96 @@
+{
+  "en": [
+    {
+      "slug": "project-based",
+      "name": "Project-Based Development",
+      "short": "A defined scope, a fixed timeline, a clear deliverable.",
+      "description": "The brief is agreed up front: scope, milestones, and a fixed commercial envelope. Best when the outcome is known and the deadline is real.",
+      "bestFor": "Launches, rebuilds, and defined deliverables.",
+      "includes": [
+        "Fixed scope and milestone plan",
+        "Dedicated project team",
+        "Weekly progress reporting",
+        "Defined acceptance criteria",
+        "Handover documentation at the end"
+      ],
+      "cta": "Scope a project"
+    },
+    {
+      "slug": "dedicated-team",
+      "name": "Dedicated Development Team",
+      "short": "Our people, working as an extension of yours.",
+      "description": "A cross-functional team assigned to your product for an agreed period, working to your roadmap and your standards rather than a fixed brief.",
+      "bestFor": "Products that need to keep moving after launch.",
+      "includes": [
+        "Dedicated squad across design and engineering",
+        "Works inside your tooling and rituals",
+        "Roadmap shaped with your product owner",
+        "Easy to scale up or down",
+        "Knowledge kept in your repositories"
+      ],
+      "cta": "Build a team"
+    },
+    {
+      "slug": "retainer-managed",
+      "name": "Retainer & Managed Services",
+      "short": "Ongoing technical ownership, with a predictable monthly cost.",
+      "description": "We take responsibility for a system and keep it healthy — maintenance, monitoring, security patches, and continuous improvement against a fixed monthly retainer.",
+      "bestFor": "Systems already in production that need care.",
+      "includes": [
+        "Fixed monthly capacity",
+        "Monitoring and on-call response",
+        "Security patching and dependency updates",
+        "Proactive performance work",
+        "Quarterly review and roadmap"
+      ],
+      "cta": "Discuss a retainer"
+    }
+  ],
+  "id": [
+    {
+      "slug": "project-based",
+      "name": "Project-Based Development",
+      "short": "Lingkup jelas, jadwal tetap, hasil yang tegas.",
+      "description": "Brief disepakati di awal: lingkup, milestone, dan batasan komersial yang tetap. Paling tepat ketika hasil sudah diketahui dan tenggatnya nyata.",
+      "bestFor": "Peluncuran, rebuild, dan hasil yang telah didefinisikan.",
+      "includes": [
+        "Lingkup dan rencana milestone tetap",
+        "Tim proyek khusus",
+        "Laporan kemajuan mingguan",
+        "Kriteria penerimaan yang jelas",
+        "Dokumentasi serah terima di akhir"
+      ],
+      "cta": "Tentukan lingkup project"
+    },
+    {
+      "slug": "dedicated-team",
+      "name": "Dedicated Development Team",
+      "short": "Tim kami, bekerja sebagai perpanjangan tim Anda.",
+      "description": "Tim lintas fungsi yang ditugaskan ke produk Anda untuk periode tertentu, mengikuti peta jalan dan standar Anda, bukan brief yang dikunci di awal.",
+      "bestFor": "Produk yang harus terus bergerak setelah peluncuran.",
+      "includes": [
+        "Squad khusus lintas desain dan rekayasa",
+        "Bekerja di dalam tooling dan ritme kerja Anda",
+        "Peta jalan disusun bersama product owner Anda",
+        "Mudah ditambah atau dikurangi",
+        "Pengetahuan tersimpan di repository Anda"
+      ],
+      "cta": "Bentuk tim"
+    },
+    {
+      "slug": "retainer-managed",
+      "name": "Retainer & Managed Services",
+      "short": "Kepemilikan teknis berkelanjutan, dengan biaya bulanan yang pasti.",
+      "description": "Kami mengambil tanggung jawab atas sebuah sistem dan menjaganya tetap sehat — pemeliharaan, pemantauan, patch keamanan, dan perbaikan berkelanjutan dengan biaya retainer bulanan tetap.",
+      "bestFor": "Sistem yang sudah produksi dan perlu dirawat.",
+      "includes": [
+        "Kapasitas tetap setiap bulan",
+        "Pemantauan dan respons on-call",
+        "Patch keamanan dan pembaruan dependensi",
+        "Perbaikan performa secara proaktif",
+        "Review dan peta jalan per kuartal"
+      ],
+      "cta": "Bahas opsi retainer"
+    }
+  ]
+}

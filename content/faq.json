@@ -1,0 +1,54 @@
+{
+  "en": [
+    {
+      "question": "How quickly can a project start?",
+      "answer": "Discovery usually begins within one to two weeks of a signed engagement. If the scope is already well defined, we can move straight into the build cycle."
+    },
+    {
+      "question": "Do you work with clients outside Indonesia?",
+      "answer": "Yes. We work with businesses across the region and beyond, and deliver in English and Bahasa Indonesia. Most collaboration happens asynchronously in writing, so time zones rarely become a blocker."
+    },
+    {
+      "question": "How do you price a project?",
+      "answer": "Project-based work is quoted against a defined scope with a fixed commercial envelope. Dedicated teams and retainers are priced per month against a committed capacity. We always give you the cost model before you commit."
+    },
+    {
+      "question": "Who owns the code and designs?",
+      "answer": "You do. Every deliverable is handed over with full ownership, documented, and tested. There are no licensing restrictions on what we build for you."
+    },
+    {
+      "question": "Can you work with our existing in-house team?",
+      "answer": "Yes, and we often do. We can join as a specialist squad inside your process, or lead the work while your team develops alongside us — depending on where you need the most leverage."
+    },
+    {
+      "question": "What happens after launch?",
+      "answer": "We hand over documentation, source code, and deployment pipelines. If you want us to keep caring for the system, we can continue under a retainer or a dedicated team."
+    }
+  ],
+  "id": [
+    {
+      "question": "Berapa lama project bisa mulai dikerjakan?",
+      "answer": "Tahap pemetaan awal biasanya dimulai dalam satu hingga dua minggu sejak kerja sama ditandatangani. Jika lingkup sudah terdefinisi jelas, kami bisa langsung masuk ke siklus development."
+    },
+    {
+      "question": "Apakah Anda bekerja dengan klien di luar Indonesia?",
+      "answer": "Ya. Kami bekerja dengan bisnis di seluruh Indonesia dan luar negeri, serta pelayanan dalam Bahasa Indonesia dan Inggris. Mayoritas kolaborasi berjalan secara asinkron dalam bentuk tertulis, sehingga zona waktu jarang menjadi hambatan."
+    },
+    {
+      "question": "Bagaimana cara harga sebuah project?",
+      "answer": "Pekerjaan berbasis project dihitung dari lingkup yang terdefinisi dengan b komersial tetap. Tim khusus dan retainer dihargai per bulan sesuai kapasitas yang dikomitmenkan. Model biayanya selalu kami sampaikan sebelum Anda memutuskan."
+    },
+    {
+      "question": "Siapa pemilik kode dan desainnya?",
+      "answer": "Anda. Setiap hasil kerja diserahkan dengan kepemilikan penuh, terdokumentasi, dan sudah diuji. Tidak ada batasan lisensi atas apa pun yang kami bangun untuk Anda."
+    },
+    {
+      "question": "Bisakah Anda bekerja dengan tim internal kami yang sudah ada?",
+      "answer": "Bisa, dan kami sering melakukannya. Kami bisa bergabung sebagai tim spesialis di dalam proses kerja Anda, atau memimpin proyek sambil tim Anda berkembang bersama kami — tergantung di mana Anda paling butuh tenaga tambahan."
+    },
+    {
+      "question": "Apa yang terjadi setelah peluncuran?",
+      "answer": "Kami menyerahkan dokumentasi, source code, dan pipeline deployment. Jika Anda ingin kami terus merawat sistem tersebut, kami bisa melanjutkan lewat retainer atau tim khusus."
+    }
+  ]
+}
