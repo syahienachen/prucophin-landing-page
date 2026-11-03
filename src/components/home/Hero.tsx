@@ -32,7 +32,7 @@ export function Hero({ locale }: { locale: Locale }) {
         </div>
 
         {/* Picture one */}
-        <div className="shutter relative order-2 col-span-12 aspect-square overflow-hidden rounded-lg bg-pure-black md:order-2 md:col-start-8 md:row-start-1 md:col-span-5 md:aspect-auto md:h-[34vh] lg:col-start-auto lg:row-start-auto lg:col-span-6 lg:h-auto">
+        <div className="media-in relative order-2 col-span-12 aspect-square overflow-hidden rounded-lg bg-pure-black md:order-2 md:col-start-8 md:row-start-1 md:col-span-5 md:aspect-auto md:h-[34vh] lg:col-start-auto lg:row-start-auto lg:col-span-6 lg:h-auto">
           <video
             className="motion-loop absolute inset-0 h-full w-full object-contain"
             autoPlay
