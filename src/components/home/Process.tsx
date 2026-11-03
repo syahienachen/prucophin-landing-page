@@ -47,7 +47,7 @@ export function Process({ locale }: { locale: Locale }) {
               type="button"
               onClick={() => setOpen(index)}
               aria-expanded={isOpen}
-              className={`relative flex flex-col overflow-hidden text-left transition-[flex] duration-500 ease-out pb-2 ${isOpen ? "p-3" : "pl-3 pr-1"} ${PANES[index % PANES.length]}`}
+              className={`relative flex flex-col overflow-hidden text-left transition-[flex] duration-500 ease-out  ${isOpen ? "p-3" : "pl-2 pr-2.5 pb-2"} ${PANES[index % PANES.length]}`}
               style={{ flex: isOpen ? "1 1 58%" : "0 0 64px" }}
             >
               {isOpen ? (
