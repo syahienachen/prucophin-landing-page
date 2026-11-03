@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactCta } from "@/components/home/ContactCta";
 import { Reveal } from "@/components/motion/Reveal";
 import { PageHead } from "@/components/ui/PageHead";
-import { Picture } from "@/components/ui/Picture";
 import { MovingPicture } from "@/components/ui/MovingPicture";
 import { Section } from "@/components/ui/Board";
 import { getInsights } from "@/lib/content";
@@ -57,21 +57,12 @@ export default async function InsightsPage({
             ? "Empat tulisan tentang keputusan yang kami ambil berulang kali, dan alasan di baliknya. Tidak ada pengumuman, tidak ada Agile di Agile. Hanya catatan yang kami pakai sendiri."
             : "Four pieces on decisions we keep having to make, and the reasons behind them. No announcements, no agile in agile. Only the notes we use ourselves."
         }
-        aside={
-          <Picture
-            src="/images/jakarta-skyline-at-night-business-district-area.jpg"
-            alt="The business district of Jakarta seen from Kuningan at night"
-            width={1920}
-            height={592}
-            className="h-[240px] md:h-[360px]"
-          />
-        }
       />
 
       <Section>
         {/*
-          The featured note comes in by its parts — the title, the picture and
-          the text — so the section is not one block that fades in as a whole.
+          The featured note comes in by its parts — the title and the text —
+          so the section is not one block that fades in as a whole.
         */}
         <div className="grid gap-2 rounded-lg bg-deep-black p-3 md:grid-cols-12 md:p-4">
           <div className="md:col-span-7">
@@ -98,21 +89,6 @@ export default async function InsightsPage({
                 {featured.excerpt}
               </p>
             </Reveal>
-          </div>
-
-          <div className="md:col-span-5">
-            <Reveal delay={90}>
-              <Picture
-                src="/images/city-activity-jakarta-unsplash.jpg"
-                alt="Jakarta at night from above, traffic light trails running between the towers"
-                width={1920}
-                height={1283}
-                className="drift h-[220px] md:h-full md:min-h-[280px]"
-              />
-            </Reveal>
-          </div>
-
-          <div className="md:col-span-12">
             <Reveal delay={140}>
               <div className="mt-2 flex flex-col gap-3">
                 {featured.body.map((paragraph) => (
@@ -121,6 +97,18 @@ export default async function InsightsPage({
                   </p>
                 ))}
               </div>
+            </Reveal>
+          </div>
+
+          <div className="md:col-span-5">
+            <Reveal delay={90}>
+              <Image
+                src="/images/The Real Cost of a Rewrite.png"
+                alt="The Real Cost of a Rewrite — a PRUCOPHIN brand illustration"
+                width={1440}
+                height={2560}
+                className="w-full rounded-lg bg-deep-black object-contain md:h-75"
+              />
             </Reveal>
           </div>
         </div>
@@ -196,12 +184,12 @@ export default async function InsightsPage({
         <div className="grid gap-6 md:grid-cols-12 md:gap-2">
           <div className="md:col-span-5">
             <Reveal>
-              <Picture
-                src="/images/jakarta-panorama.jpg"
-                alt="The skyline of central Jakarta with Monas and the park around Merdeka Square"
-                width={1920}
-                height={939}
-                className="drift h-[240px] md:h-[420px]"
+              <Image
+                src="/images/Why We Write These.png"
+                alt="Why We Write These — a PRUCOPHIN brand illustration"
+                width={2048}
+                height={2048}
+                className="drift w-full rounded-lg object-cover md:h-62.5"
               />
             </Reveal>
           </div>

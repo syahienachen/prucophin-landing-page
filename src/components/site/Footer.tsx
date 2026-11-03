@@ -1,5 +1,4 @@
 import Link from "next/link";
-import credits from "../../../public/images/credits.json";
 import { getServices, getSiteContent, type SiteContent } from "@/lib/content";
 import type { Locale } from "@/lib/locale";
 
@@ -16,16 +15,6 @@ const PAIRS = [
 ];
 
 const HEIGHTS = [100, 74, 90, 100, 66, 84, 100, 78, 92];
-
-/* Only the media that appear on the page are credited. */
-const USED_MEDIA = new Set([
-  "public/images/jakarta-skyline-part-2.jpg",
-  "public/images/jakarta-skyline-at-night-business-district-area.jpg",
-  "public/images/tanjung-priok-container-terminal-2006.jpg",
-  "public/images/bandung-jakarta-container-train-in-early-2000s.jpg",
-  "public/images/city-activity-jakarta-unsplash.jpg",
-  "public/images/jakarta-panorama.jpg",
-]);
 
 export function Footer({
   locale,
@@ -48,26 +37,11 @@ export function Footer({
     block.height = HEIGHTS[index % HEIGHTS.length];
   });
 
-  const used = credits.filter(
-    (credit) => credit.creditRequired && USED_MEDIA.has(credit.file),
-  );
-  const photoCreditLine = used
-    .filter((credit) => credit.media === "image")
-    .map((credit) => `${credit.short} by ${credit.creator} (${credit.license})`)
-    .join(" · ");
-
   return (
     <footer className="bg-graphite pt-8 pb-6 md:pt-10">
       {/* The same box the sections use, so the footer's margins are the
           page's margins at every width. */}
       <div className="mx-auto w-full max-w-[88rem] px-4">
-        <p className="max-w-[60ch] text-small text-silver">
-          {locale === "id"
-            ? "Foto desaturasi dan dipotong dari koleksi terbuka:"
-            : "Photographs desaturated and cropped from open collections:"}{" "}
-          {photoCreditLine}. {locale === "id" ? "Via" : "Via"} Wikimedia Commons.
-        </p>
-
         {/* The mark, built large */}
         <div
           className="flex h-[18vh] min-h-[120px] items-end gap-1 md:h-[22vh] md:min-h-[180px]"

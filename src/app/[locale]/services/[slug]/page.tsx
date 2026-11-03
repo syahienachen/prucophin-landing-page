@@ -23,61 +23,136 @@ const PICTURES: {
   fit: "cover" | "contain";
   tileClassName: string;
 }[] = [
+    {
+      src: "/images/Banner Think Wisely Build Meaningfully.png",
+      alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+      width: 3552,
+      height: 1184,
+      grayscale: true,
+      fit: "contain",
+      tileClassName: "bg-pure-black",
+    },
+    {
+      src: "/images/Banner Think Wisely Build Meaningfully.png",
+      alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+      width: 3552,
+      height: 1184,
+      grayscale: true,
+      fit: "contain",
+      tileClassName: "bg-pure-black",
+    },
+    {
+      src: "/images/Banner Think Wisely Build Meaningfully.png",
+      alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+      width: 3552,
+      height: 1184,
+      grayscale: true,
+      fit: "contain",
+      tileClassName: "bg-pure-black",
+    },
+    {
+      src: "/images/Banner Think Wisely Build Meaningfully.png",
+      alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+      width: 3552,
+      height: 1184,
+      grayscale: true,
+      fit: "contain",
+      tileClassName: "bg-pure-black",
+    },
+    {
+      src: "/images/Banner Think Wisely Build Meaningfully.png",
+      alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+      width: 3552,
+      height: 1184,
+      grayscale: true,
+      fit: "contain",
+      tileClassName: "bg-pure-black",
+    },
+    {
+      src: "/images/Banner Think Wisely Build Meaningfully.png",
+      alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+      width: 3552,
+      height: 1184,
+      grayscale: true,
+      fit: "contain",
+      tileClassName: "bg-pure-black",
+    },
+  ];
+
+/*
+  Each service carries its own illustration on the cover, so a discipline
+  opens on the artwork that names it rather than a shared city photograph.
+
+  The illustrations are square and carry their own dark ground, so the tile
+  keeps the page's surface tone and the artwork sits inside it as a picture.
+*/
+const SERVICE_ILLUSTRATIONS: Record<
+  string,
   {
-    src: "/images/Visual Layanan Monokrom.png",
-    alt: "The PRUCOPHIN wordmark drawn in orange strokes beside the words Visual Layanan",
-    width: 2240,
-    height: 1792,
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
+    grayscale: boolean;
+    fit: "cover" | "contain";
+    tileClassName: string;
+  }
+> = {
+  "web-development": {
+    src: "/images/Ilustrasi Web Development.png",
+    alt: "Ilustrasi Web Development — a PRUCOPHIN brand illustration of a web interface being assembled",
+    width: 2048,
+    height: 2048,
     grayscale: false,
     fit: "contain",
-    tileClassName: "bg-pure-black",
+    tileClassName: "bg-deep-black",
   },
-  {
-    src: "/images/city-activity-jakarta-unsplash.jpg",
-    alt: "Jakarta at night from above, traffic light trails running between the towers",
-    width: 1920,
-    height: 1283,
-    grayscale: true,
-    fit: "cover",
-    tileClassName: "bg-graphite",
+  "ui-ux-design": {
+    src: "/images/Ilustrasi UI UX Design.png",
+    alt: "Ilustrasi UI UX Design — a PRUCOPHIN brand illustration of a wireframe being drawn",
+    width: 2048,
+    height: 2048,
+    grayscale: false,
+    fit: "contain",
+    tileClassName: "bg-deep-black",
   },
-  {
-    src: "/images/tanjung-priok-container-terminal-2006.jpg",
-    alt: "Container cranes at Tanjung Priok, the port of Jakarta",
-    width: 1920,
-    height: 1281,
-    grayscale: true,
-    fit: "cover",
-    tileClassName: "bg-graphite",
+  "custom-software-development": {
+    src: "/images/Ilustrasi Custom Software Development.png",
+    alt: "Ilustrasi Custom Software Development — a PRUCOPHIN brand illustration of layered system blocks",
+    width: 2048,
+    height: 2048,
+    grayscale: false,
+    fit: "contain",
+    tileClassName: "bg-deep-black",
   },
-  {
-    src: "/images/bandung-jakarta-container-train-in-early-2000s.jpg",
-    alt: "A container train running from Bandung to the port of Tanjung Priok",
-    width: 1920,
-    height: 1515,
-    grayscale: true,
-    fit: "cover",
-    tileClassName: "bg-graphite",
+  "mobile-app-development": {
+    src: "/images/Ilustrasi Mobile App Development.png",
+    alt: "Ilustrasi Mobile App Development — a PRUCOPHIN brand illustration of a phone with an interface being laid out",
+    width: 2048,
+    height: 2048,
+    grayscale: false,
+    fit: "contain",
+    tileClassName: "bg-deep-black",
   },
-  {
-    src: "/images/jakarta-panorama.jpg",
-    alt: "The skyline of central Jakarta with Monas and the park around Merdeka Square",
-    width: 1920,
-    height: 939,
-    grayscale: true,
-    fit: "cover",
-    tileClassName: "bg-graphite",
+  "it-consulting": {
+    src: "/images/Ilustrasi IT Consulting.png",
+    alt: "Ilustrasi IT Consulting — a PRUCOPHIN brand illustration of a system being reviewed",
+    width: 2048,
+    height: 2048,
+    grayscale: false,
+    fit: "contain",
+    tileClassName: "bg-deep-black",
   },
-  {
-    src: "/images/jakarta-skyline-at-night-business-district-area.jpg",
-    alt: "The business district of Jakarta seen from Kuningan at night",
-    width: 1920,
-    height: 592,
-    grayscale: true,
-    fit: "cover",
-    tileClassName: "bg-graphite",
+  "cloud-devops": {
+    src: "/images/Ilustrasi Cloud dan DevOps.png",
+    alt: "Ilustrasi Cloud dan DevOps — a PRUCOPHIN brand illustration of a deployment pipeline",
+    width: 2048,
+    height: 2048,
+    grayscale: false,
+    fit: "contain",
+    tileClassName: "bg-deep-black",
   },
-];
+};
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
@@ -119,8 +194,7 @@ export default async function ServicePage({
   const site = getSiteContent(locale);
   const services = getServices(locale);
   const index = services.findIndex((item) => item.slug === service.slug);
-  const first = PICTURES[index % PICTURES.length];
-  const second = PICTURES[(index + 3) % PICTURES.length];
+  const second = SERVICE_ILLUSTRATIONS[service.slug] ?? PICTURES[(index + 3) % PICTURES.length];
   const third = PICTURES[(index + 1) % PICTURES.length];
   const others = services.filter((item) => item.slug !== service.slug);
 
@@ -130,18 +204,6 @@ export default async function ServicePage({
         locale={locale}
         title={service.name}
         lead={service.description}
-        aside={
-          <Picture
-            src={first.src}
-            alt={first.alt}
-            width={first.width}
-            height={first.height}
-            grayscale={first.grayscale}
-            fit={first.fit}
-            tileClassName={first.tileClassName}
-            className="h-[240px] md:h-[360px]"
-          />
-        }
       />
 
       <Section>
@@ -176,7 +238,7 @@ export default async function ServicePage({
                 grayscale={second.grayscale}
                 fit={second.fit}
                 tileClassName={second.tileClassName}
-                className="h-[240px] md:h-[420px]"
+                className="h-[240px] md:h-[500px]"
               />
             </Reveal>
           </div>
@@ -247,7 +309,7 @@ export default async function ServicePage({
             grayscale={third.grayscale}
             fit={third.fit}
             tileClassName={third.tileClassName}
-            className="mt-2 h-[220px] md:h-[300px]"
+            className="mt-2 aspect-[3/1] w-full"
           />
         </Reveal>
       </Section>

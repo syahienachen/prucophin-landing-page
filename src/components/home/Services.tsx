@@ -55,11 +55,11 @@ export function Services({ locale }: { locale: Locale }) {
         >
           <div className="h-full overflow-hidden rounded-lg bg-pure-black">
             <Image
-              src="/images/Visual Layanan Monokrom.png"
-              alt="The PRUCOPHIN wordmark drawn in orange strokes beside the words Visual Layanan"
-              width={2240}
-              height={1792}
-              className="h-full w-full object-contain"
+              src="/images/Connected Ecosystem.png"
+              alt="An abstract illustration of a connected ecosystem of systems"
+              width={2048}
+              height={2048}
+              className="h-full w-full object-cover"
             />
           </div>
         </Reveal>

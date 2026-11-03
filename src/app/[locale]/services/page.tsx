@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactCta } from "@/components/home/ContactCta";
@@ -46,18 +47,6 @@ export default async function ServicesPage({
           locale === "id"
             ? "Enam bidang, satu tim. Anda dapat memesan satu layanan saja, atau menyerahkan seluruh pekerjaan itu kepada kami. Nama yang sama bekerja di semuanya."
             : "Six lines of work, one team. You can take one service on its own, or hand the whole of it over. The same name stands behind all of it."
-        }
-        aside={
-          <Picture
-            src="/images/Visual Layanan Monokrom.png"
-            alt="The PRUCOPHIN wordmark drawn in orange strokes beside the words Visual Layanan"
-            width={2240}
-            height={1792}
-            grayscale={false}
-            fit="contain"
-            tileClassName="bg-pure-black"
-            className="h-[240px] md:h-[360px]"
-          />
         }
       />
 
@@ -123,14 +112,17 @@ export default async function ServicesPage({
         </div>
       </Section>
 
-      <Section>
+      <Section className="py-0">
         <Reveal>
           <Picture
-            src="/images/tanjung-priok-container-terminal-2006.jpg"
-            alt="The container terminal at Tanjung Priok, the port that serves Jakarta"
-            width={1920}
-            height={1281}
-            className="h-[240px] md:h-[360px]"
+            src="/images/Banner Think Wisely Build Meaningfully.png"
+            alt="Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner"
+            width={3552}
+            height={1184}
+            className="aspect-[3/1] w-full"
+            tileClassName="bg-pure-black"
+            grayscale={false}
+            fit="contain"
           />
         </Reveal>
       </Section>
@@ -139,12 +131,12 @@ export default async function ServicesPage({
         <div className="grid gap-6 md:grid-cols-12 md:gap-2">
           <div className="md:col-span-5">
             <Reveal>
-              <Picture
-                src="/images/bandung-jakarta-container-train-in-early-2000s.jpg"
-                alt="A container train running from Bandung to the port of Tanjung Priok"
-                width={1920}
-                height={1515}
-                className="h-[260px] md:h-[440px]"
+              <Image
+                src="/images/One Team, One Standard.png"
+                alt="One Team, One Standard — a PRUCOPHIN brand illustration"
+                width={2048}
+                height={2048}
+                className="h-[260px] w-full rounded-lg bg-deep-black object-cover md:h-[440px]"
               />
             </Reveal>
           </div>

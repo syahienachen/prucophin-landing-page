@@ -95,14 +95,14 @@ export function IndustriesDeck({
         </h2>
 
         <div className="mt-8 flex h-[380px] gap-1 overflow-hidden">
-          {/* A sector of our own world: freight moving between Java's cities. */}
+          {/* A sector of our own world: the industries we know, drawn as a city. */}
           <div className="w-[22%] shrink-0 overflow-hidden rounded-lg bg-graphite">
             <Image
-              src="/images/bandung-jakarta-container-train-in-early-2000s.jpg"
-              alt="A container train running from Bandung to the port of Tanjung Priok, Jakarta"
-              width={1920}
-              height={1515}
-              className="h-full w-full object-cover grayscale"
+              src="/images/The Sector We Knows.png"
+              alt="An isometric illustration of a city divided into working sectors"
+              width={2048}
+              height={2048}
+              className="h-full w-full object-cover"
             />
           </div>
 

@@ -5,7 +5,6 @@ import { AboutTiles } from "@/components/home/About";
 import { ContactCta } from "@/components/home/ContactCta";
 import { Reveal } from "@/components/motion/Reveal";
 import { PageHead } from "@/components/ui/PageHead";
-import { Picture } from "@/components/ui/Picture";
 import { MovingPicture } from "@/components/ui/MovingPicture";
 import { Section } from "@/components/ui/Board";
 import { getSiteContent } from "@/lib/content";
@@ -107,7 +106,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                 alt="Built for Ownership — the PRUCOPHIN brand illustration"
                 width={2048}
                 height={2048}
-                className="aspect-square w-full rounded-lg bg-pure-black object-cover"
+                className="aspect-square w-full rounded-lg bg-deep-black object-cover"
               />
             </Reveal>
           </div>
@@ -136,12 +135,12 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
 
           <div className="md:col-span-6">
             <Reveal delay={90}>
-              <Picture
-                src="/images/jakarta-panorama.jpg"
-                alt="The skyline of central Jakarta with Monas and the park around Merdeka Square"
-                width={1920}
-                height={939}
-                className="h-[240px] md:h-[360px]"
+              <Image
+                src="/images/The City We Build From.png"
+                alt="The city we build from — a PRUCOPHIN brand illustration of Jakarta"
+                width={2048}
+                height={2048}
+                className="md:h-60 w-full rounded-lg bg-deep-black object-cover md:mt-30"
               />
             </Reveal>
           </div>

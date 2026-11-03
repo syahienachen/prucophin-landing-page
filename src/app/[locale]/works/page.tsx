@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactCta } from "@/components/home/ContactCta";
 import { Reveal } from "@/components/motion/Reveal";
 import { PageHead } from "@/components/ui/PageHead";
-import { Picture } from "@/components/ui/Picture";
 import { MovingPicture } from "@/components/ui/MovingPicture";
 import { Section } from "@/components/ui/Board";
 import { getServices, getSiteContent, getWorks } from "@/lib/content";
@@ -52,15 +52,6 @@ export default async function WorksPage({ params }: PageProps<"/[locale]/works">
           locale === "id"
             ? "Enam engagement terakhir, dijelaskan apa adanya: apa yang dimiliki klien, apa yang kami ubah, dan apa yang berjalan sejak itu."
             : "Six recent engagements, described plainly: what the client had, what we changed, and what has been running since."
-        }
-        aside={
-          <Picture
-            src="/images/tanjung-priok-container-terminal-2006.jpg"
-            alt="Container cranes at Tanjung Priok, the port of Jakarta"
-            width={1920}
-            height={1281}
-            className="h-[240px] md:h-[360px]"
-          />
         }
       />
 
@@ -154,12 +145,12 @@ export default async function WorksPage({ params }: PageProps<"/[locale]/works">
 
           <div className="md:col-span-6">
             <Reveal delay={120}>
-              <Picture
-                src="/images/bandung-jakarta-container-train-in-early-2000s.jpg"
-                alt="A container train running from Bandung to the port of Tanjung Priok"
-                width={1920}
-                height={1515}
-                className="h-[240px] md:h-[360px]"
+              <Image
+                src="/images/What the Work Had in Common.png"
+                alt="What the Work Had in Common — a PRUCOPHIN brand illustration"
+                width={2048}
+                height={2048}
+                className="h-[240px] w-full rounded-lg object-cover md:h-60"
               />
             </Reveal>
           </div>

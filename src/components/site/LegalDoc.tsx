@@ -15,38 +15,22 @@ function slugify(value: string) {
 }
 
 /*
-  Two places, one per legal page: a picture for the head of the page and a
-  wide band for the body. Both are open photographs of the city the company
-  works in, never a picture of the document itself.
+  One place per legal page: a wide band at the head of the body. It is an
+  open photograph of the city the company works in, never a picture of the
+  document itself.
 */
 const PLACES = [
   {
-    aside: {
-      src: "/images/jakarta-panorama.jpg",
-      alt: "The skyline of central Jakarta with Monas and the park around Merdeka Square",
-      width: 1920,
-      height: 939,
-    },
-    band: {
-      src: "/images/tanjung-priok-container-terminal-2006.jpg",
-      alt: "Container cranes standing over the Tanjung Priok container terminal in Jakarta",
-      width: 1920,
-      height: 1281,
-    }
+    src: "/images/Banner Think Wisely Build Meaningfully.png",
+    alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+    width: 3552,
+    height: 1184,
   },
   {
-    aside: {
-      src: "/images/jakarta-skyline-at-night-business-district-area.jpg",
-      alt: "The business district of Jakarta lit up at night, seen from Kuningan",
-      width: 1920,
-      height: 592,
-    },
-    band: {
-      src: "/images/bandung-jakarta-container-train-in-early-2000s.jpg",
-      alt: "A container train running the line between Bandung and Jakarta",
-      width: 1920,
-      height: 1515,
-    },
+    src: "/images/Banner Think Wisely Build Meaningfully.png",
+    alt: "Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner",
+    width: 3552,
+    height: 1184,
   },
 ];
 
@@ -69,15 +53,6 @@ export function LegalDoc({
         locale={locale}
         title={page.title}
         lead={page.intro}
-        aside={
-          <Picture
-            src={place.aside.src}
-            alt={place.aside.alt}
-            width={place.aside.width}
-            height={place.aside.height}
-            className="h-[240px] md:h-[360px]"
-          />
-        }
       />
 
       <Section>
@@ -109,11 +84,14 @@ export function LegalDoc({
             <Reveal>
               <div className="mb-2">
                 <Picture
-                  src={place.band.src}
-                  alt={place.band.alt}
-                  width={place.band.width}
-                  height={place.band.height}
-                  className="h-[180px] md:h-[280px]"
+                  src={place.src}
+                  alt={place.alt}
+                  width={place.width}
+                  height={place.height}
+                  className="aspect-[3/1] w-full"
+                  tileClassName="bg-pure-black"
+                  grayscale={false}
+                  fit="contain"
                 />
               </div>
             </Reveal>

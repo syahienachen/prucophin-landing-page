@@ -10,14 +10,14 @@ export function ContactCta({ locale }: { locale: Locale }) {
   return (
     <Section bleed>
       <div className="grid grid-cols-1 gap-2 md:grid-cols-12">
-        {/* Left flank: a photograph that drifts */}
+        {/* Left flank: an illustration that drifts */}
         <div className="drift min-w-0 overflow-hidden rounded-lg bg-graphite md:col-span-3 md:h-[360px]">
           <Image
-            src="/images/tanjung-priok-container-terminal-2006.jpg"
-            alt="Container cranes at Tanjung Priok, the port of Jakarta"
-            width={1920}
-            height={1281}
-            className="h-full w-full object-cover grayscale"
+            src="/images/Tell Us What You Are Building.png"
+            alt="An illustration of a city block being assembled from separate pieces"
+            width={2048}
+            height={2048}
+            className="h-full w-full object-cover"
           />
         </div>
 

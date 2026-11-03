@@ -45,15 +45,6 @@ export default async function ContactPage({
         locale={locale}
         title={contact.title}
         lead={contact.description}
-        aside={
-          <Picture
-            src="/images/city-activity-jakarta-unsplash.jpg"
-            alt="Jakarta at night from above, traffic light trails running between the towers"
-            width={1920}
-            height={1283}
-            className="h-[240px] md:h-[360px]"
-          />
-        }
       />
 
       <Section>
@@ -100,14 +91,14 @@ export default async function ContactPage({
 
             <Reveal delay={160}>
               <Picture
-                src="/images/Visual Layanan Monokrom.png"
-                alt="The PRUCOPHIN wordmark drawn in orange strokes beside the words Visual Layanan"
-                width={2240}
-                height={1792}
+                src="/images/Tell Us What You Are Building 2.png"
+                alt="Tell Us What You Are Building — a PRUCOPHIN brand illustration"
+                width={2048}
+                height={2048}
                 grayscale={false}
                 fit="contain"
                 tileClassName="bg-pure-black"
-                className="h-[200px] md:h-[300px]"
+                className="object-contain"
               />
             </Reveal>
 
@@ -151,18 +142,24 @@ export default async function ContactPage({
         </div>
       </Section>
 
-      <Section>
+      <Section className="py-0">
         <Reveal>
           <Picture
-            src="/images/bandung-jakarta-container-train-in-early-2000s.jpg"
-            alt="A container train running from Bandung to the port of Tanjung Priok"
-            width={1920}
-            height={1515}
-            className="h-[220px] md:h-[340px]"
+            src="/images/Banner Think Wisely Build Meaningfully.png"
+            alt="Think Wisely. Build Meaningfully. — the PRUCOPHIN brand banner"
+            width={3552}
+            height={1184}
+            className="aspect-[3/1] w-full"
+            tileClassName="bg-pure-black"
+            grayscale={false}
+            fit="contain"
           />
         </Reveal>
+      </Section>
+
+      <Section>
         <Reveal delay={90}>
-          <MovingPicture className="mt-2" />
+          <MovingPicture />
         </Reveal>
       </Section>
     </>

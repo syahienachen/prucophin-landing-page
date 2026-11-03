@@ -32,14 +32,28 @@ export function Hero({ locale }: { locale: Locale }) {
         </div>
 
         {/* Picture one */}
-        <div className="shutter order-2 col-span-12 overflow-hidden rounded-lg bg-pure-black md:order-2 md:col-start-8 md:row-start-1 md:col-span-5 md:h-[34vh] lg:col-start-auto lg:row-start-auto lg:col-span-6 lg:h-auto">
+        <div className="shutter relative order-2 col-span-12 aspect-square overflow-hidden rounded-lg bg-pure-black md:order-2 md:col-start-8 md:row-start-1 md:col-span-5 md:aspect-auto md:h-[34vh] lg:col-start-auto lg:row-start-auto lg:col-span-6 lg:h-auto">
+          <video
+            className="motion-loop absolute inset-0 h-full w-full object-contain"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            poster="/images/dari-tantangan-menjadi-solusi.png"
+            width={1869}
+            height={1670}
+            aria-hidden="true"
+          >
+            <source src="/images/Animasi loop hero.mp4" type="video/mp4" />
+          </video>
           <Image
             src="/images/dari-tantangan-menjadi-solusi.png"
             alt="Dari Tantangan Menjadi Solusi — from challenge to solution"
             width={1869}
             height={1670}
             priority
-            className="h-full w-full object-contain"
+            className="motion-still absolute inset-0 h-full w-full object-contain"
           />
         </div>
 
