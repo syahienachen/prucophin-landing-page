@@ -59,7 +59,6 @@ export default async function ContactPage({
             <Reveal delay={90}>
               <div className="mt-6">
                 <ContactForm
-                  locale={locale}
                   form={contact.form}
                   services={getServices(locale)}
                   engagementModels={getEngagementModels(locale)}

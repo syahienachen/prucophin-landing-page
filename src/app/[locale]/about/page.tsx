@@ -14,7 +14,6 @@ export async function generateMetadata({
   params,
 }: PageProps<"/[locale]/about">): Promise<Metadata> {
   const { locale } = await params;
-  const site = getSiteContent(isLocale(locale) ? locale : "en");
 
   return {
     title: locale === "id" ? "Tentang" : "About",
