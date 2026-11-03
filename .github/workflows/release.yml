@@ -23,6 +23,7 @@ jobs:
       - name: Verify
         run: |
           npm run lint
+          npx next typegen
           npx tsc --noEmit
           npm run build
 
