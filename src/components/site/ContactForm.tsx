@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import type { EngagementModel, Service, SiteContent } from "@/lib/content";
-import type { Locale } from "@/lib/locale";
 
 type FormCopy = SiteContent["contact"]["form"];
 type FieldName =
@@ -69,13 +68,56 @@ function Select({
 }
 
 /*
+  Label and Error live at module scope on purpose: a component declared
+  inside the form is a new component type on every render, which React
+  throws away and rebuilds, taking its state with it.
+*/
+function FieldLabel({
+  name,
+  copy,
+  children,
+}: {
+  name: FieldName;
+  copy: FormCopy;
+  children: React.ReactNode;
+}) {
+  return (
+    <span className="block text-caption font-semibold text-soft-white">
+      {children}
+      {name === "services" ? (
+        <span className="ml-1 font-normal text-silver">({copy.required})</span>
+      ) : null}
+    </span>
+  );
+}
+
+function FieldError({
+  name,
+  errors,
+  copy,
+}: {
+  name: FieldName;
+  errors: Partial<Record<FieldName, boolean>>;
+  copy: FormCopy;
+}) {
+  if (!errors[name]) {
+    return null;
+  }
+
+  return (
+    <p className="mt-1 text-caption text-flame-red">
+      {name === "email" ? copy.emailError : copy.requiredError}
+    </p>
+  );
+}
+
+/*
   The site has no mail transport behind it, so the inquiry leaves the way the
   rest of the site's contact points work: the visitor's own mail client,
   opened with every answer already filled in. The fields are validated here
   first, so nobody sends an empty form to the team.
 */
 export function ContactForm({
-  locale,
   form,
   services,
   engagementModels,
@@ -83,7 +125,6 @@ export function ContactForm({
   timelineOptions,
   recipient,
 }: {
-  locale: Locale;
   form: FormCopy;
   services: Service[];
   engagementModels: EngagementModel[];
@@ -165,29 +206,6 @@ export function ContactForm({
   const inputClass =
     "w-full rounded-lg bg-charcoal px-3 py-2 text-body text-soft-white outline-none transition-colors placeholder:text-silver focus:bg-graphite";
 
-  function Error({ name }: { name: FieldName }) {
-    if (!errors[name]) {
-      return null;
-    }
-
-    return (
-      <p className="mt-1 text-caption text-flame-red">
-        {name === "email" ? form.emailError : form.requiredError}
-      </p>
-    );
-  }
-
-  function Label({ name, children }: { name: FieldName; children: React.ReactNode }) {
-    return (
-      <span className="block text-caption font-semibold text-soft-white">
-        {children}
-        {name === "services" ? (
-          <span className="ml-1 font-normal text-silver">({form.required})</span>
-        ) : null}
-      </span>
-    );
-  }
-
   const remaining = DESCRIPTION_LIMIT - values.description.length;
 
   return (
@@ -200,7 +218,7 @@ export function ContactForm({
 
       <div className="grid gap-2 md:grid-cols-2">
         <div>
-          <Label name="name">{form.name}</Label>
+          <FieldLabel name="name" copy={form}>{form.name}</FieldLabel>
           <input
             className={`mt-1 ${inputClass}`}
             value={values.name}
@@ -208,11 +226,11 @@ export function ContactForm({
             placeholder={form.namePlaceholder}
             aria-invalid={errors.name ? true : undefined}
           />
-          <Error name="name" />
+          <FieldError name="name" errors={errors} copy={form} />
         </div>
 
         <div>
-          <Label name="email">{form.email}</Label>
+          <FieldLabel name="email" copy={form}>{form.email}</FieldLabel>
           <input
             type="email"
             className={`mt-1 ${inputClass}`}
@@ -221,11 +239,11 @@ export function ContactForm({
             placeholder={form.emailPlaceholder}
             aria-invalid={errors.email ? true : undefined}
           />
-          <Error name="email" />
+          <FieldError name="email" errors={errors} copy={form} />
         </div>
 
         <div>
-          <Label name="company">{form.company}</Label>
+          <FieldLabel name="company" copy={form}>{form.company}</FieldLabel>
           <input
             className={`mt-1 ${inputClass}`}
             value={values.company}
@@ -233,11 +251,11 @@ export function ContactForm({
             placeholder={form.companyPlaceholder}
             aria-invalid={errors.company ? true : undefined}
           />
-          <Error name="company" />
+          <FieldError name="company" errors={errors} copy={form} />
         </div>
 
         <div>
-          <Label name="engagement">{form.engagement}</Label>
+          <FieldLabel name="engagement" copy={form}>{form.engagement}</FieldLabel>
           <Select
             value={values.engagement}
             onChange={(value) => set("engagement", value)}
@@ -250,12 +268,12 @@ export function ContactForm({
               </option>
             ))}
           </Select>
-          <Error name="engagement" />
+          <FieldError name="engagement" errors={errors} copy={form} />
         </div>
       </div>
 
       <div>
-        <Label name="services">{form.services}</Label>
+        <FieldLabel name="services" copy={form}>{form.services}</FieldLabel>
         <div className="mt-1 flex flex-wrap gap-1">
           {services.map((service) => {
             const checked = values.services.includes(service.slug);
@@ -280,12 +298,12 @@ export function ContactForm({
             );
           })}
         </div>
-        <Error name="services" />
+        <FieldError name="services" errors={errors} copy={form} />
       </div>
 
       <div className="grid gap-2 md:grid-cols-2">
         <div>
-          <Label name="budget">{form.budget}</Label>
+          <FieldLabel name="budget" copy={form}>{form.budget}</FieldLabel>
           <Select
             value={values.budget}
             onChange={(value) => set("budget", value)}
@@ -298,11 +316,11 @@ export function ContactForm({
               </option>
             ))}
           </Select>
-          <Error name="budget" />
+          <FieldError name="budget" errors={errors} copy={form} />
         </div>
 
         <div>
-          <Label name="timeline">{form.timeline}</Label>
+          <FieldLabel name="timeline" copy={form}>{form.timeline}</FieldLabel>
           <Select
             value={values.timeline}
             onChange={(value) => set("timeline", value)}
@@ -315,12 +333,12 @@ export function ContactForm({
               </option>
             ))}
           </Select>
-          <Error name="timeline" />
+          <FieldError name="timeline" errors={errors} copy={form} />
         </div>
       </div>
 
       <div>
-        <Label name="description">{form.description}</Label>
+        <FieldLabel name="description" copy={form}>{form.description}</FieldLabel>
         <textarea
           rows={5}
           maxLength={DESCRIPTION_LIMIT}
@@ -331,7 +349,7 @@ export function ContactForm({
           aria-invalid={errors.description ? true : undefined}
         />
         <div className="mt-1 flex items-center justify-between gap-2">
-          <Error name="description" />
+          <FieldError name="description" errors={errors} copy={form} />
           <span className="ml-auto text-caption text-silver">
             {form.charactersLeft.replace("{n}", String(remaining))}
           </span>

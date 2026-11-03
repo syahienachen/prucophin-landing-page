@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { LOCALE_COOKIE, LOCALES, type Locale } from "@/lib/locale";
 
 const LABELS: Record<Locale, string> = {
@@ -10,13 +11,22 @@ const LABELS: Record<Locale, string> = {
 /**
  * The cookie is the single source of truth for the language, and proxy reads
  * it on every request. A full reload is the honest way to change it: the
- * server then renders the new language on the first paint.
+ * server then renders the new language on the first paint. The write happens
+ * in an effect because a render must not touch the document.
  */
 export function LocaleSwitcher({ locale }: { locale: Locale }) {
+  const [pending, setPending] = useState<Locale | null>(null);
+
+  useEffect(() => {
+    if (!pending) return;
+
+    document.cookie = `${LOCALE_COOKIE}=${pending}; path=/; max-age=31536000; samesite=lax`;
+    window.location.reload();
+  }, [pending]);
+
   function pick(next: Locale) {
     if (next === locale) return;
-    document.cookie = `${LOCALE_COOKIE}=${next}; path=/; max-age=31536000; samesite=lax`;
-    window.location.reload();
+    setPending(next);
   }
 
   return (
