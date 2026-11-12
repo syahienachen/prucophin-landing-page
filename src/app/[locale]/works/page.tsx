@@ -72,7 +72,7 @@ export default async function WorksPage({ params }: PageProps<"/[locale]/works">
               >
                 <div className="order-2 md:order-1 md:col-start-1 md:col-span-2">
                   <p className="text-caption text-silver">
-                    {work.client} · {work.year}
+                    {work.sector} · {work.year}
                   </p>
                 </div>
 
@@ -99,8 +99,8 @@ export default async function WorksPage({ params }: PageProps<"/[locale]/works">
                   </div>
                   <p className="mt-4 text-caption text-silver">
                     {locale === "id"
-                      ? "Klien dan sektor disamarkan. Rinciannya dibahas di percakapan awal."
-                      : "Client and sector are withheld. The detail is worth a first conversation."}
+                      ? "Nama klien disamarkan. Rinciannya dibahas di percakapan awal."
+                      : "The client's name is withheld. The detail is worth a first conversation."}
                   </p>
                 </div>
               </article>

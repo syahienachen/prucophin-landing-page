@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getServices } from "@/lib/content";
-
-const BASE = "https://prucophin.com";
+import { SITE_URL as BASE } from "@/lib/site-url";
 
 /*
   The site is bilingual, and both languages are reachable at a clean path

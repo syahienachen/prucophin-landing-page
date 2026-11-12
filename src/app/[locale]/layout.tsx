@@ -5,6 +5,7 @@ import { Footer } from "@/components/site/Footer";
 import { Navbar } from "@/components/site/Navbar";
 import { getSiteContent } from "@/lib/content";
 import { LOCALES, isLocale } from "@/lib/locale";
+import { SITE_URL } from "@/lib/site-url";
 import "../globals.css";
 
 const manrope = Manrope({
@@ -13,7 +14,7 @@ const manrope = Manrope({
   display: "swap",
 });
 
-// Inter is the brand's secondary face, fixed by docs/branding-guidline.md.
+// Inter is the brand's secondary face, fixed by .docs/branding-guidline.md.
 const inter = Inter({ // taste-skill-ignore
   variable: "--font-inter",
   subsets: ["latin"],
@@ -21,7 +22,7 @@ const inter = Inter({ // taste-skill-ignore
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://prucophin.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "PRUCOPHIN · Think Wisely. Build Meaningfully.",
     template: "%s · PRUCOPHIN",

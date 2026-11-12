@@ -1,5 +1,19 @@
 {
   "en": {
+    "entity": {
+      "heading": "The company behind this site",
+      "intro": "PRUCOPHIN is operated by the legal entity below. Questions about this site, about an inquiry you have sent, or about your personal data all reach that entity directly.",
+      "fields": {
+        "legalName": "Legal name",
+        "entityForm": "Legal form",
+        "registeredAddress": "Registered address",
+        "registrationNumber": "Registration number",
+        "dataController": "Data protection contact",
+        "effectiveDate": "Effective from",
+        "jurisdiction": "Governing law"
+      },
+      "incompleteNotice": "Some of these details are still being completed. Ask us and we will send the full registration record."
+    },
     "privacy": {
       "title": "Privacy Policy",
       "updated": "Last updated 1 October 2026",
@@ -28,7 +42,7 @@
         {
           "heading": "Your choices",
           "paragraphs": [
-            "You can ask us to show you the information we hold about you, to correct it, or to delete it. You can also ask us to delete an inquiry you no longer want us to act on. Write to hello@prucophin.com and we will respond.",
+            "You can ask us to show you the information we hold about you, to correct it, or to delete it. You can also ask us to delete an inquiry you no longer want us to act on. Write to the data protection contact named above and we will respond.",
             "This site sets no advertising or analytics cookies. The only storage this site uses is the cookie that remembers your language choice, which stays on your own device and is not shared."
           ]
         },
@@ -98,6 +112,20 @@
     }
   },
   "id": {
+    "entity": {
+      "heading": "Badan usaha di balik situs ini",
+      "intro": "PRUCOPHIN dijalankan oleh badan usaha di bawah ini. Pertanyaan tentang situs ini, tentang pertanyaan yang Anda kirimkan, maupun tentang data pribadi Anda, semuanya sampai langsung ke badan usaha tersebut.",
+      "fields": {
+        "legalName": "Nama badan usaha",
+        "entityForm": "Bentuk badan usaha",
+        "registeredAddress": "Alamat terdaftar",
+        "registrationNumber": "Nomor pendirian",
+        "dataController": "Kontak pengendali data",
+        "effectiveDate": "Berlaku sejak",
+        "jurisdiction": "Yurisdiksi"
+      },
+      "incompleteNotice": "Sebagian detail ini masih dilengkapi. Tanyakan kepada kami dan kami akan mengirimkan catatan pendirian lengkap."
+    },
     "privacy": {
       "title": "Kebijakan Privasi",
       "updated": "Terakhir diperbarui 1 Oktober 2026",
@@ -126,7 +154,7 @@
         {
           "heading": "Pilihan Anda",
           "paragraphs": [
-            "Anda dapat meminta kami menampilkan informasi yang kami simpan tentang Anda, memperbaikinya, atau menghapusnya. Anda juga dapat meminta kami menghapus pertanyaan yang tidak lagi ingin Anda tindak lanjuti. Tulislah ke hello@prucophin.com dan kami akan menjawab.",
+            "Anda dapat meminta kami menampilkan informasi yang kami simpan tentang Anda, memperbaikinya, atau menghapusnya. Anda juga dapat meminta kami menghapus pertanyaan yang tidak lagi ingin Anda tindak lanjuti. Tulislah ke kontak pengendali data yang tertera di atas dan kami akan menjawab.",
             "Situs ini tidak memasang cookie iklan maupun analitik. Satu-satunya penyimpanan yang dipakai situs ini adalah cookie yang mengingat pilihan bahasa Anda, yang tetap di perangkat Anda sendiri dan tidak dibagikan."
           ]
         },

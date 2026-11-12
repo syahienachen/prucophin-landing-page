@@ -1,9 +1,11 @@
+import Image from "next/image";
 import { Reveal } from "@/components/motion/Reveal";
 import { MovingPicture } from "@/components/ui/MovingPicture";
 import { PageHead } from "@/components/ui/PageHead";
 import { Picture } from "@/components/ui/Picture";
 import { Section } from "@/components/ui/Board";
-import type { LegalPage } from "@/lib/content";
+import { getLegalEntityCopy, type LegalPage } from "@/lib/content";
+import { CONTACT_EMAIL, getLegalEntity, missingEntityFields } from "@/lib/entity";
 import type { Locale } from "@/lib/locale";
 
 function slugify(value: string) {
@@ -46,6 +48,18 @@ export function LegalDoc({
   other: { label: string; href: string };
 }) {
   const place = PLACES[index % PLACES.length];
+  const entityCopy = getLegalEntityCopy(locale);
+  const entity = getLegalEntity();
+  const missing = missingEntityFields(entity);
+  const entityRows: [string, string][] = [
+    [entityCopy.fields.legalName, entity.legalName],
+    [entityCopy.fields.entityForm, entity.entityForm],
+    [entityCopy.fields.registeredAddress, entity.registeredAddress],
+    [entityCopy.fields.registrationNumber, entity.registrationNumber],
+    [entityCopy.fields.dataController, entity.dataController],
+    [entityCopy.fields.effectiveDate, entity.effectiveDate],
+    [entityCopy.fields.jurisdiction, entity.jurisdiction],
+  ];
 
   return (
     <>
@@ -53,7 +67,64 @@ export function LegalDoc({
         locale={locale}
         title={page.title}
         lead={page.intro}
+        aside={
+          /*
+            The city the entity is registered in, not a picture of the
+            document: the policy belongs to a company that works somewhere.
+          */
+          <div className="aspect-video w-full overflow-hidden rounded-lg bg-pure-black">
+            <Image
+              src="/images/The City We Build From.png"
+              alt="Jakarta — the city PRUCOPHIN is registered in"
+              width={2048}
+              height={2048}
+              className="h-full w-full object-cover"
+            />
+          </div>
+        }
       />
+
+      {/*
+        The particulars get a band of their own, edge to edge: the label sits
+        on the left margin, the value on the right one. A reader looking for
+        the entity behind the policy finds it before they read a clause.
+      */}
+      <Section bleed>
+        <div className="bg-graphite">
+          <div className="mx-auto w-full max-w-[88rem] px-4">
+            <Reveal>
+              <div className="py-6 md:py-8">
+                <h2 className="font-display text-title font-bold leading-snug text-soft-white">
+                  {entityCopy.heading}
+                </h2>
+                <p className="mt-2 max-w-[68ch] text-body text-soft-white">
+                  {entityCopy.intro}
+                </p>
+                <dl className="mt-4 flex flex-col gap-3">
+                  {entityRows.map(([label, value]) => (
+                    <div
+                      key={label}
+                      className="grid gap-1 md:grid-cols-12 md:gap-3"
+                    >
+                      <dt className="text-small text-silver md:col-span-7">
+                        {label}
+                      </dt>
+                      <dd className="text-small text-soft-white md:col-span-5 md:text-right">
+                        {value}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                {missing.length > 0 ? (
+                  <p className="mt-4 max-w-[52ch] text-caption text-silver">
+                    {entityCopy.incompleteNotice}
+                  </p>
+                ) : null}
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </Section>
 
       <Section>
         <div className="grid gap-6 md:grid-cols-12 md:gap-2">
@@ -130,10 +201,10 @@ export function LegalDoc({
                     : "Something on this page is unclear? Ask us directly, and we will answer within two working days."}
                 </p>
                 <a
-                  href="mailto:hello@prucophin.com"
+                  href={`mailto:${CONTACT_EMAIL}`}
                   className="inline-flex items-center rounded-lg bg-pure-black px-3 py-2 text-small font-semibold text-soft-white transition-colors hover:bg-charcoal"
                 >
-                  hello@prucophin.com
+                  {CONTACT_EMAIL}
                 </a>
                 <a
                   href={other.href}

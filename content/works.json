@@ -2,7 +2,7 @@
   "en": [
     {
       "slug": "retail-commerce-platform",
-      "client": "Regional Retail Group",
+      "sector": "Retail & E-commerce",
       "title": "Commerce, built to scale",
       "summary": "Replaced a legacy storefront with a modular platform that handles regional pricing, stock, and checkout without a rewrite.",
       "services": [
@@ -13,7 +13,7 @@
     },
     {
       "slug": "patient-portal",
-      "client": "Healthcare Network",
+      "sector": "Healthcare",
       "title": "Care that starts sooner",
       "summary": "Design and build of an accessible portal covering appointments, records, and follow-up — adopted across eleven clinics.",
       "services": [
@@ -24,7 +24,7 @@
     },
     {
       "slug": "logistics-operations",
-      "client": "Logistics Operator",
+      "sector": "Logistics & Transport",
       "title": "Field operations, live",
       "summary": "A mobile-first operations tool replacing clipboard workflows, with live tracking for depot and field teams.",
       "services": [
@@ -35,7 +35,7 @@
     },
     {
       "slug": "cloud-migration",
-      "client": "Financial Services Startup",
+      "sector": "Financial Services",
       "title": "Cloud, zero downtime",
       "summary": "Infrastructure as code, automated delivery, and an observability stack that made releases routine for a growing team.",
       "services": [
@@ -46,7 +46,7 @@
     },
     {
       "slug": "learning-platform",
-      "client": "Education Group",
+      "sector": "Education",
       "title": "Learning that lands",
       "summary": "Course delivery, assessment, and reporting rebuilt around how learners actually progress.",
       "services": [
@@ -57,7 +57,7 @@
     },
     {
       "slug": "logistics-visibility",
-      "client": "Manufacturing Group",
+      "sector": "Manufacturing",
       "title": "Plant to shelf, visible",
       "summary": "A custom operations platform unifying production, inventory, and distribution reporting.",
       "services": [
@@ -70,7 +70,7 @@
   "id": [
     {
       "slug": "retail-commerce-platform",
-      "client": "Grup Ritel Regional",
+      "sector": "Ritel & E-commerce",
       "title": "Commerce, siap tumbuh",
       "summary": "Mengganti storefront lama dengan platform modular yang menangani harga, stok, dan checkout per wilayah tanpa perlu penulisan ulang.",
       "services": [
@@ -81,7 +81,7 @@
     },
     {
       "slug": "patient-portal",
-      "client": "Jaringan Kesehatan",
+      "sector": "Kesehatan",
       "title": "Layanan yang lebih awal",
       "summary": "Desain dan pembangunan portal aksesibel untuk janji temu, rekam medis, dan tindak lanjut — dipakai di sebelas klinik.",
       "services": [
@@ -92,7 +92,7 @@
     },
     {
       "slug": "logistics-operations",
-      "client": "Operator Logistik",
+      "sector": "Logistik & Transportasi",
       "title": "Operasional lapangan",
       "summary": "Alat operasional mobile-first menggantikan alur kerja berbasis kertas, dengan pelacakan langsung untuk tim depot dan lapangan.",
       "services": [
@@ -103,7 +103,7 @@
     },
     {
       "slug": "cloud-migration",
-      "client": "Startup Layanan Keuangan",
+      "sector": "Jasa Keuangan",
       "title": "Cloud, tanpa jeda",
       "summary": "Infrastruktur sebagai kode, pengiriman otomatis, dan stack observabilitas yang membuat rilis menjadi hal rutin bagi tim yang tumbuh.",
       "services": [
@@ -114,7 +114,7 @@
     },
     {
       "slug": "learning-platform",
-      "client": "Grup Pendidikan",
+      "sector": "Pendidikan",
       "title": "Belajar yang melekat",
       "summary": "Penyampaian materi, asesmen, dan pelaporan dibangun ulang mengikuti cara peserta belajar sebenarnya.",
       "services": [
@@ -125,7 +125,7 @@
     },
     {
       "slug": "logistics-visibility",
-      "client": "Grup Manufaktur",
+      "sector": "Manufaktur",
       "title": "Pabrik ke etalase, terlihat",
       "summary": "Platform operasional khusus yang menyatukan produksi, inventori, dan pelaporan distribusi.",
       "services": [

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getServices, getSiteContent, type SiteContent } from "@/lib/content";
+import { CONTACT_EMAIL, getLegalEntity, MISSING } from "@/lib/entity";
 import type { Locale } from "@/lib/locale";
 
 /*
@@ -25,6 +26,8 @@ export function Footer({
 }) {
   const site = content ?? getSiteContent(locale);
   const services = getServices(locale);
+  const { legalName } = getLegalEntity();
+  const copyrightName = legalName === MISSING ? site.brand.name : legalName;
   const blocks = PAIRS.flatMap((group, groupIndex) =>
     group.pair.split("").map((letter) => ({
       letter,
@@ -112,10 +115,10 @@ export function Footer({
                   {site.footer.contactHeading}
                 </p>
                 <a
-                  href="mailto:hello@prucophin.com"
+                  href={`mailto:${CONTACT_EMAIL}`}
                   className="mt-2 block text-caption text-silver transition-colors hover:text-soft-white"
                 >
-                  hello@prucophin.com
+                  {CONTACT_EMAIL}
                 </a>
                 <Link
                   href="/contact"
@@ -134,7 +137,9 @@ export function Footer({
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-center">
           <div className="flex flex-wrap items-center gap-3">
-            <p className="text-caption text-silver">{site.footer.copyright}</p>
+            <p className="text-caption text-silver">
+              {site.footer.copyright.replace("{name}", copyrightName)}
+            </p>
             {site.footer.legal.map((item) => (
               <Link
                 key={item.href}

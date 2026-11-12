@@ -56,7 +56,7 @@ export function Works({ locale }: { locale: Locale }) {
                 {disciplineOf(work.services[0], work.services[0])}
               </span>
               <span className="text-small text-soft-white">
-                {work.client} · {work.year}
+                {work.sector} · {work.year}
               </span>
             </span>
           </Link>
@@ -88,7 +88,7 @@ export function Works({ locale }: { locale: Locale }) {
                 </div>
 
                 <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-pure-black p-2 text-caption text-soft-white transition-colors group-hover:bg-soft-white group-hover:text-pure-black">
-                  <span>{work.client}</span>
+                  <span>{work.sector}</span>
                   <span>{work.year}</span>
                 </div>
               </Link>

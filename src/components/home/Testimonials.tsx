@@ -8,7 +8,7 @@ const BANDS = ["bg-innovation-orange", "bg-flame-red", "bg-deep-red"];
   The blueprint shows a shallow portrait of each speaker. There are no
   client photographs to use, and inventing faces would put words in the
   mouths of people who do not exist, so each frame is a flat colour band
-  carrying the speaker's initials.
+  carrying the sector's initials.
 */
 export function Testimonials({ locale }: { locale: Locale }) {
   const { headings } = getSiteContent(locale);
@@ -25,7 +25,7 @@ export function Testimonials({ locale }: { locale: Locale }) {
           {testimonials.map((testimonial, index) => {
             return (
               <figure
-                key={testimonial.company}
+                key={testimonial.sector}
                 className={`flex flex-col ${
                   index === 0 ? "md:col-span-4" : "md:col-span-3"
                 }`}
@@ -42,7 +42,7 @@ export function Testimonials({ locale }: { locale: Locale }) {
                 <figcaption className="mt-2">
                   <p className="text-small text-soft-white">
                     {testimonial.role}
-                    <span className="text-silver"> · {testimonial.company}</span>
+                    <span className="text-silver"> · {testimonial.sector}</span>
                   </p>
                   <blockquote className="mt-1 text-small text-soft-white">
                     {testimonial.quote}

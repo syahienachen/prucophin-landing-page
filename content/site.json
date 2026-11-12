@@ -242,7 +242,7 @@
         "Exploratory"
       ],
       "direct": {
-        "email": "hello@prucophin.com",
+        "email": "{email}",
         "note": "Every inquiry is read by the person who would do the work, and answered within two working days.",
         "reply": "Two working days."
       }
@@ -263,7 +263,7 @@
           "href": "/terms"
         }
       ],
-      "copyright": "PRUCOPHIN. All rights reserved."
+      "copyright": "© {name}. All rights reserved."
     }
   },
   "id": {
@@ -509,7 +509,7 @@
         "Masih eksplorasi"
       ],
       "direct": {
-        "email": "hello@prucophin.com",
+        "email": "{email}",
         "note": "Setiap pertanyaan dibaca oleh orang yang akan mengerjakan pekerjaannya, dan dibalas dalam dua hari kerja.",
         "reply": "Dua hari kerja."
       }
@@ -530,7 +530,7 @@
           "href": "/terms"
         }
       ],
-      "copyright": "PRUCOPHIN. Seluruh hak cipta dilindungi."
+      "copyright": "© {name}. Seluruh hak cipta dilindungi."
     }
   }
 }

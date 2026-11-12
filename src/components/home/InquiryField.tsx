@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { CONTACT_EMAIL } from "@/lib/entity";
 
 /**
  * There is no backend yet, so the field opens an email with the visitor's
@@ -31,7 +32,7 @@ export function InquiryField({
     const body = encodeURIComponent(
       `Business email: ${email}\n\nTell us about the project here.`,
     );
-    window.location.href = `mailto:hello@prucophin.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
   }
 
   return (

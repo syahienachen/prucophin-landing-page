@@ -7,6 +7,7 @@ import servicesJson from "../../content/services.json";
 import siteJson from "../../content/site.json";
 import testimonialsJson from "../../content/testimonials.json";
 import worksJson from "../../content/works.json";
+import { CONTACT_EMAIL } from "@/lib/entity";
 import type { Locale } from "@/lib/locale";
 
 /*
@@ -23,14 +24,25 @@ export type Testimonial = (typeof testimonialsJson.en)[number];
 export type Work = (typeof worksJson.en)[number];
 export type Industry = (typeof industriesJson.en)[number];
 export type Insight = (typeof insightsJson.en)[number];
-export type LegalPage = (typeof legalJson.en)[keyof typeof legalJson.en];
+export type LegalPage = (typeof legalJson.en)["privacy"] | (typeof legalJson.en)["terms"];
+export type LegalEntityCopy = (typeof legalJson.en)["entity"];
 
 function pick<T>(en: T, id: T, locale: Locale): T {
   return locale === "id" ? id : en;
 }
 
 export function getSiteContent(locale: Locale): SiteContent {
-  return pick(siteJson.en, siteJson.id, locale);
+  const site = pick(siteJson.en, siteJson.id, locale);
+  return {
+    ...site,
+    contact: {
+      ...site.contact,
+      direct: {
+        ...site.contact.direct,
+        email: site.contact.direct.email.replace("{email}", CONTACT_EMAIL),
+      },
+    },
+  };
 }
 
 export function getServices(locale: Locale): Service[] {
@@ -70,4 +82,8 @@ export function getLegal(
   locale: Locale,
 ): LegalPage {
   return pick(legalJson.en, legalJson.id, locale)[page];
+}
+
+export function getLegalEntityCopy(locale: Locale): LegalEntityCopy {
+  return pick(legalJson.en.entity, legalJson.id.entity, locale);
 }

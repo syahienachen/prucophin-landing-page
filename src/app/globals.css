@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
-  Dark-first theme. The brand palette is fixed by docs/branding-guidline.md:
+  Dark-first theme. The brand palette is fixed by .docs/branding-guidline.md:
   no purple, blue, or cyan tokens may be added.
 
   Role mapping used across the page:
