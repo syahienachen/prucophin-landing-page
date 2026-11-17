@@ -1,4 +1,5 @@
 import engagementModelsJson from "../../content/engagement-models.json";
+import errorsJson from "../../content/errors.json";
 import faqJson from "../../content/faq.json";
 import industriesJson from "../../content/industries.json";
 import insightsJson from "../../content/insights.json";
@@ -26,6 +27,7 @@ export type Industry = (typeof industriesJson.en)[number];
 export type Insight = (typeof insightsJson.en)[number];
 export type LegalPage = (typeof legalJson.en)["privacy"] | (typeof legalJson.en)["terms"];
 export type LegalEntityCopy = (typeof legalJson.en)["entity"];
+export type ErrorCopy = typeof errorsJson.en;
 
 function pick<T>(en: T, id: T, locale: Locale): T {
   return locale === "id" ? id : en;
@@ -86,4 +88,8 @@ export function getLegal(
 
 export function getLegalEntityCopy(locale: Locale): LegalEntityCopy {
   return pick(legalJson.en.entity, legalJson.id.entity, locale);
+}
+
+export function getErrorCopy(locale: Locale): ErrorCopy {
+  return pick(errorsJson.en, errorsJson.id, locale);
 }

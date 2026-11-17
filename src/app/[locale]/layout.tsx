@@ -5,6 +5,7 @@ import { Footer } from "@/components/site/Footer";
 import { Navbar } from "@/components/site/Navbar";
 import { getSiteContent } from "@/lib/content";
 import { LOCALES, isLocale } from "@/lib/locale";
+import { LocaleProvider } from "@/lib/locale-context";
 import { SITE_URL } from "@/lib/site-url";
 import "../globals.css";
 
@@ -73,7 +74,9 @@ export default async function LocaleLayout({
           }}
         />
         <Navbar locale={locale} nav={site.nav} />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1">
+          <LocaleProvider locale={locale}>{children}</LocaleProvider>
+        </main>
         <Footer locale={locale} content={site} />
       </body>
     </html>

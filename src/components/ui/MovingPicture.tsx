@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { LazyVideo } from "@/components/ui/LazyVideo";
 
 /**
  * The one moving picture on the site: a short loop of the brand's own
@@ -63,24 +63,16 @@ export function MovingPicture({
     <div
       className={`relative overflow-hidden rounded-lg ${film.ground} ${film.shape} ${className}`}
     >
-      <video
-        className="motion-loop absolute inset-0 h-full w-full object-contain"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
+      <LazyVideo
+        src={film.src}
+        type="video/webm"
         poster={film.poster}
-        aria-hidden="true"
-      >
-        <source src={film.src} type="video/webm" />
-      </video>
-      <Image
-        className="motion-still absolute inset-0 h-full w-full object-contain"
-        src={film.poster}
-        alt={film.alt}
-        width={film.width}
-        height={film.height}
+        still={{
+          src: film.poster,
+          alt: film.alt,
+          width: film.width,
+          height: film.height,
+        }}
       />
     </div>
   );

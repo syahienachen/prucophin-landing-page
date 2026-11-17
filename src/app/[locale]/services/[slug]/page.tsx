@@ -8,6 +8,7 @@ import { Picture } from "@/components/ui/Picture";
 import { MovingPicture } from "@/components/ui/MovingPicture";
 import { Section } from "@/components/ui/Board";
 import { getService, getServices, getSiteContent } from "@/lib/content";
+import { SERVICE_ILLUSTRATIONS } from "@/lib/illustrations";
 import { LOCALES, isLocale } from "@/lib/locale";
 
 /*
@@ -86,73 +87,6 @@ const PICTURES: {
   The illustrations are square and carry their own dark ground, so the tile
   keeps the page's surface tone and the artwork sits inside it as a picture.
 */
-const SERVICE_ILLUSTRATIONS: Record<
-  string,
-  {
-    src: string;
-    alt: string;
-    width: number;
-    height: number;
-    grayscale: boolean;
-    fit: "cover" | "contain";
-    tileClassName: string;
-  }
-> = {
-  "web-development": {
-    src: "/images/Ilustrasi Web Development.png",
-    alt: "Ilustrasi Web Development — a PRUCOPHIN brand illustration of a web interface being assembled",
-    width: 2048,
-    height: 2048,
-    grayscale: false,
-    fit: "contain",
-    tileClassName: "bg-deep-black",
-  },
-  "ui-ux-design": {
-    src: "/images/Ilustrasi UI UX Design.png",
-    alt: "Ilustrasi UI UX Design — a PRUCOPHIN brand illustration of a wireframe being drawn",
-    width: 2048,
-    height: 2048,
-    grayscale: false,
-    fit: "contain",
-    tileClassName: "bg-deep-black",
-  },
-  "custom-software-development": {
-    src: "/images/Ilustrasi Custom Software Development.png",
-    alt: "Ilustrasi Custom Software Development — a PRUCOPHIN brand illustration of layered system blocks",
-    width: 2048,
-    height: 2048,
-    grayscale: false,
-    fit: "contain",
-    tileClassName: "bg-deep-black",
-  },
-  "mobile-app-development": {
-    src: "/images/Ilustrasi Mobile App Development.png",
-    alt: "Ilustrasi Mobile App Development — a PRUCOPHIN brand illustration of a phone with an interface being laid out",
-    width: 2048,
-    height: 2048,
-    grayscale: false,
-    fit: "contain",
-    tileClassName: "bg-deep-black",
-  },
-  "it-consulting": {
-    src: "/images/Ilustrasi IT Consulting.png",
-    alt: "Ilustrasi IT Consulting — a PRUCOPHIN brand illustration of a system being reviewed",
-    width: 2048,
-    height: 2048,
-    grayscale: false,
-    fit: "contain",
-    tileClassName: "bg-deep-black",
-  },
-  "cloud-devops": {
-    src: "/images/Ilustrasi Cloud dan DevOps.png",
-    alt: "Ilustrasi Cloud dan DevOps — a PRUCOPHIN brand illustration of a deployment pipeline",
-    width: 2048,
-    height: 2048,
-    grayscale: false,
-    fit: "contain",
-    tileClassName: "bg-deep-black",
-  },
-};
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
