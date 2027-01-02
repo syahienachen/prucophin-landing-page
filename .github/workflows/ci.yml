@@ -29,5 +29,8 @@ jobs:
           npx next typegen
           npx tsc --noEmit
 
+      - name: Test
+        run: npm run test:coverage
+
       - name: Build
         run: npm run build

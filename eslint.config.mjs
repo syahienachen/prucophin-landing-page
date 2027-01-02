@@ -12,6 +12,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "coverage/**",
     // Agent tooling lives here but is not part of the site.
     ".agents/**",
   ]),
